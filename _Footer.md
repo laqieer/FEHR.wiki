@@ -1,1 +1,1 @@
-Fire Emblem Heroes Remake
+Fire Emblem Heroes Remake Wiki
