@@ -1,4 +1,4 @@
-# Treasure/隠し財宝
+# Hidden Treasure (隠し財宝)
 
 |Treasure ID|Chapter ID|Coordinate Range|
 |---|---|---|
