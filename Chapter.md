@@ -1,4 +1,4 @@
-|Chapter|Japanese Title|English Title|Chinese title|Video|
+|Chapter|Japanese Title|English Title|Chinese Title|Video|
 |---|---|---|---|---|
 |序|至天の世界| World of Zenith| 至天世界|[BV1RV411a71E](https://www.bilibili.com/video/BV1RV411a71E/)|
 |1|汝が力を示せ| Proof of Power| 示汝之力|[BV1Rt4y1a7oK](https://www.bilibili.com/video/BV1Rt4y1a7oK/)|
