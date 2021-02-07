@@ -84,7 +84,7 @@
 |81|銀の髪の乙女| The Silver-Haired Maiden| 銀髮少女||
 |82|奇妙な守護者| Ensnared by Beauty| 奇妙的守護者||
 |83|異貌の騎士| A Menacing Swordsman| 異貌的騎士||
-|84|炎剣、地を薙ぐ| Steel Sears the Land| 炎劍　橫掃大地||
+|84|炎剣、地を薙ぐ| Steel Sears the Land| 炎劍　橫掃大地|[BV1wp4y1S7du](https://www.bilibili.com/video/BV1wp4y1S7du/)|
 |85|守るべき人々のために| Protecting the People| 為了要守護的人們||
 |86|緋閃の女剣士| Crimson Flash| 緋閃女劍士||
 |87|光と影の王女| Princesses in Shadow| 光與影之公主||
@@ -94,92 +94,92 @@
 |91|灰空に舞う魔女| Dance of the Witch| 灰空中飛舞的魔女||
 |92|邪竜目覚めし時| The Fell Dragon Rises| 邪龍甦醒之時||
 |93|暗黒皇帝| The Dark Emperor| 暗黑皇帝||
-|94|炎の狩人| Hunted by the Flames| 炎之狩獵者||
+|94|炎の狩人| Hunted by the Flames| 炎之狩獵者|[BV14D4y1Q7EY](https://www.bilibili.com/video/BV14D4y1Q7EY/)|
 |95|夢見る姿は彼方に| A Distant Dream| 遙不可及的夢中人||
 |96|聖痕の騎士| The Branded Knight| 聖痕騎士||
 |97|軍師の娘| The Tactician's Daughter| 軍師之女||
 |98|軍師の息子| The Tactician's Son| 軍師之子||
-|99|炎剣の鞘| Sheathed Steel| 炎劍之鞘||
+|99|炎剣の鞘| Sheathed Steel| 炎劍之鞘|[BV1Bt4y197kP](https://www.bilibili.com/video/BV1Bt4y197kP/)|
 |100|夢は間近に| Echoing Dreams| 夢想近在咫尺||
 |101|魔道騎士の剣| Blade of the Mage Knight| 魔道騎士之劍||
 |102|不屈の意志| Indomitable Spirits| 不屈的意志||
 |103|魔道騎士二人| Book and Blade| 兩位魔道騎士||
-|104|邂逅、そして| Snow and Ash| 邂逅之後||
+|104|邂逅、そして| Snow and Ash| 邂逅之後|[BV1rT4y177qL](https://www.bilibili.com/video/BV1rT4y177qL/)|
 |105|氷の子はここに願う| Prayer of the Child of Ice| 冰之子在此祈求||
 |106|荒ぶる炎鎮める力を| Tame the Savage Flame| 抑制狂焰之力||
 |107|不死を殺し、不滅を滅す| Unquenchable, Undying| 殺死不死者、毀滅不滅者||
 |108|その力を、器に| Vessel Filled with Power| 願得此力，宿於此器||
-|109|氷の儀| Rite of Frost| 冰之儀式||
+|109|氷の儀| Rite of Frost| 冰之儀式|[BV1Av411z72W](https://www.bilibili.com/video/BV1Av411z72W/)|
 |110|炎獄の門番| The Infernal Jailer| 炎獄的守衛||
 |111|魔剣の黒騎士| The Demon Sword| 魔劍的黑騎士||
 |112|雷神降り立つ| The Goddess of Thunder| 雷神降臨||
 |113|炎の踊り子| Dancer of Flames| 炎之舞孃||
-|114|地獄の底| Into the Blaze| 地獄深淵||
-|115|王城攻略| To the Castle| 攻略王城||
+|114|地獄の底| Into the Blaze| 地獄深淵|[BV1yz411e7Ge](https://www.bilibili.com/video/BV1yz411e7Ge/)|
+|115|王城攻略| To the Castle| 攻略王城|[BV1E5411e7qs](https://www.bilibili.com/video/BV1E5411e7qs/)|
 |116|場違いな探究者| Misplaced Wisdom| 格格不入的探究者||
 |117|牙の兄妹| Family of Fangs| 牙的兄妹||
 |118|剣姫| Sword Vassal| 劍姬||
-|119|炎の王、死す| The King's Demise| 炎之王，死亡||
+|119|炎の王、死す| The King's Demise| 炎之王，死亡|[BV1454y1q777](https://www.bilibili.com/video/BV1454y1q777/)|
 |120|敵の敵| The Enemy of My Enemy| 敵人的敵人||
-|121|花占いの行方| Flower Fortunes| 花占卜的去向||
-|122|地獄の底から| From the Depths of Hell| 來自地獄深淵||
+|121|花占いの行方| Flower Fortunes| 花占卜的去向|[BV1mv411i7Xo](https://www.bilibili.com/video/BV1mv411i7Xo/)|
+|122|地獄の底から| From the Depths of Hell| 來自地獄深淵|[BV1mv411i7Xo](https://www.bilibili.com/video/BV1mv411i7Xo/)|
 |123|天空の舞踏| Dance in the Sky| 空中的舞會||
-|124|骨灰の谷| Burnt-Bone Gorge| 骨灰之谷||
-|125|疑心| Suspicion| 猜疑||
+|124|骨灰の谷| Burnt-Bone Gorge| 骨灰之谷|[BV1wi4y1371Z](https://www.bilibili.com/video/BV1wi4y1371Z/)|
+|125|疑心| Suspicion| 猜疑|[BV1ui4y137LQ](https://www.bilibili.com/video/BV1ui4y137LQ/)|
 |126|地の継承者| Scion of a Crusader| 地之繼承者||
 |127|這いずり彷徨う| Prowling Beast| 於底層徬徨||
-|128|風の継承者| Led by the Breeze| 風之繼承者||
-|129|裏切者は| The Traitor| 叛徒||
-|130|王女レーギャルン| Princess Laegjarn| 公主瑞瓦伽倫||
+|128|風の継承者| Led by the Breeze| 風之繼承者|[BV1uV411r7d6](https://www.bilibili.com/video/BV1uV411r7d6/)|
+|129|裏切者は| The Traitor| 叛徒|[BV19t4y197en](https://www.bilibili.com/video/BV19t4y197en/)|
+|130|王女レーギャルン| Princess Laegjarn| 公主瑞瓦伽倫|[BV1xz4y1D7ff](https://www.bilibili.com/video/BV1xz4y1D7ff/)|
 |131|炎の贄たち| The Sacrifices| 炎之祭品||
 |132|氷の従者| Maid of Ice| 冰之侍從||
-|133|王女レーヴァテイン| Princess Laevatein| 公主瑞瓦提恩||
-|134|炎王スルト| Surtr, Ruler of Flame| 炎王斯爾特||
-|135|死者は昼歩く| The Dead Arrive| 流連的死者||
+|133|王女レーヴァテイン| Princess Laevatein| 公主瑞瓦提恩|[BV17k4y1B7xh](https://www.bilibili.com/video/BV17k4y1B7xh/)|
+|134|炎王スルト| Surtr, Ruler of Flame| 炎王斯爾特|[BV18z411v7Q9](https://www.bilibili.com/video/BV18z411v7Q9/)|
+|135|死者は昼歩く| The Dead Arrive| 流連的死者|[BV1ja4y1a7BC](https://www.bilibili.com/video/BV1ja4y1a7BC/)|
 |136|王国に差す影| Askr in Shadow| 侵入王國的黑影||
-|137|撃殺の剣士| Lethal Swordsman| 殺戮的劍士||
-|138|鏖殺の魔女| Omnicidal Witch| 滅絕的魔女||
-|139|優しき死神| Merciful Death| 溫柔的死神||
-|140|王命| The King's Order| 王命||
+|137|撃殺の剣士| Lethal Swordsman| 殺戮的劍士|[BV1kV411B7WK](https://www.bilibili.com/video/BV1kV411B7WK/)|
+|138|鏖殺の魔女| Omnicidal Witch| 滅絕的魔女|[BV1Qp4y1i7HW](https://www.bilibili.com/video/BV1Qp4y1i7HW/)|
+|139|優しき死神| Merciful Death| 溫柔的死神|[BV19a4y1a7b1](https://www.bilibili.com/video/BV19a4y1a7b1/)|
+|140|王命| The King's Order| 王命|[BV1a54y1q7Cx](https://www.bilibili.com/video/BV1a54y1q7Cx/)|
 |141|冥府より吹く風| The Tomb Exhales| 自冥界吹拂之風||
 |142|死者の道| Path of the Dead| 死者之路||
 |143|先行偵察| Courting Danger| 偵查前鋒||
 |144|王の姿| The Makings of a King| 王的姿態||
-|145|二十年前の傷痕| The Scar Remembers| 二十年前的傷痕||
-|146|凶兆の鴉王| The Ominous Raven| 凶兆的鴉王||
-|147|狼女王の牙| Fangs of the Wolf Queen| 狼女王之牙||
+|145|二十年前の傷痕| The Scar Remembers| 二十年前的傷痕|[BV1ZZ4y1u7jH](https://www.bilibili.com/video/BV1ZZ4y1u7jH/)|
+|146|凶兆の鴉王| The Ominous Raven| 凶兆的鴉王|[BV1D54y1q7XS](https://www.bilibili.com/video/BV1D54y1q7XS/)|
+|147|狼女王の牙| Fangs of the Wolf Queen| 狼女王之牙|[BV1cV411r7T8](https://www.bilibili.com/video/BV1cV411r7T8/)|
 |148|鷹王と白の王子| Hawk and Heron| 鷹王與純白王子||
-|149|死が、そこにいる| Close to Death| 死亡，就在該處||
+|149|死が、そこにいる| Close to Death| 死亡，就在該處|[BV1jK4y1x71a](https://www.bilibili.com/video/BV1jK4y1x71a/)|
 |150|定められた死| No Cheating Death| 被註定的死亡||
 |151|妖狐の親子| Kitsune Family| 妖狐親子||
 |152|ガルーの親子| Wolfskin Family| 加魯親子||
 |153|零れゆく砂| Running Out of Time| 散落之砂||
-|154|死が、迎えに来る| Death's Arrival| 當死亡來迎接||
-|155|失われたもの| Loss| 所失之物||
+|154|死が、迎えに来る| Death's Arrival| 當死亡來迎接|[BV1LD4y1D7AF](https://www.bilibili.com/video/BV1LD4y1D7AF/)|
+|155|失われたもの| Loss| 所失之物|[BV1Hp4y1i7Fs](https://www.bilibili.com/video/BV1Hp4y1i7Fs/)|
 |156|傭兵天馬騎士| Airborne Mercenary| 傭兵天馬騎士||
 |157|草原の戦士たち| Warriors of the Plains| 草原的戰士們||
 |158|魔竜の目覚め| The Demon Dragon Wakes| 魔龍甦醒||
-|159|死中に生を| Into the Gates| 死裡求生||
+|159|死中に生を| Into the Gates| 死裡求生|[BV1Fk4y1m7pe](https://www.bilibili.com/video/BV1Fk4y1m7pe/)|
 |160|幾千の惨劇を| Tragedy upon Tragedy| 歷經無數慘劇||
 |161|獣戦士たち| Warriors of the Laguz| 獸戰士們||
-|162|再びの死| Death Visits Again| 再次死亡||
+|162|再びの死| Death Visits Again| 再次死亡|[BV1xf4y1R7Zh](https://www.bilibili.com/video/BV1xf4y1R7Zh/)|
 |163|獅子王咆哮す| Hear the Lion's Roar| 獅子王咆哮||
 |164|アスクの血脈| The Blood of Askr| 亞斯克的血脈||
 |165|いつか見た景色| Familiar Scenery| 似曾相識的景色||
-|166|身を焦がす竜血| Boiling Blood| 沸騰的龍血||
+|166|身を焦がす竜血| Boiling Blood| 沸騰的龍血|[BV1m54y1q7n1](https://www.bilibili.com/video/BV1m54y1q7n1/)|
 |167|ひとり、みるゆめ| Trapped, Alone| 獨自一人所見的夢||
 |168|焼き尽くせぬ狂気| Engulfed by Madness| 燃燒不盡的狂氣||
 |169|温もりの花| Compassion Blooms| 暖之花||
 |170|滅びの地で| Ruinous Land| 於滅亡之地||
 |171|最後の種族| Almost Extinct| 最後的種族||
 |172|花の残り香| Their Fragrance Lingers...| 花的殘香||
-|173|神託の少女| Tiny Harbinger| 神諭少女||
-|174|書は語る、滅びを| Foreboding Words| 書訴說著滅亡||
+|173|神託の少女| Tiny Harbinger| 神諭少女|[BV1ZZ4y1T71d](https://www.bilibili.com/video/BV1ZZ4y1T71d/)|
+|174|書は語る、滅びを| Foreboding Words| 書訴說著滅亡|[BV1hA411Y7CA](https://www.bilibili.com/video/BV1hA411Y7CA/)|
 |175|一時の休戦| A Pause in Hostilities| 暫時休戰||
 |176|青獅子の守護者| The Protector| 青獅子的守護者||
 |177|野望の寵児| The Schemer| 野心的寵兒||
 |178|黒鷲を継ぐ者| The Future| 黑鷲的繼承者||
-|179|正気を失うには、十分だ| My Sanity Died with Them| 足以讓人失去理智||
+|179|正気を失うには、十分だ| My Sanity Died with Them| 足以讓人失去理智|[BV1GC4y187sC](https://www.bilibili.com/video/BV1GC4y187sC/)|
 |180|彼女の名は| Truth of Her Name| 她的名字||
 |181|令嬢と修道士| Maiden and Devotee| 大小姐與修道士||
 |182|エンブラに入りて| Inside Embla| 入境恩布拉||
@@ -189,37 +189,37 @@
 |186|仮面騎士の放浪| The Masked Wanderer| 蒙面騎士的流浪||
 |187|踊り子の審美| Polarized Judgments| 舞者的審美觀||
 |188|神竜王の微睡み| An Addled Dragon| 神龍王的小憩||
-|189|俺は知り、お前は知らない| Bitter Realizations| 我知你所不知||
+|189|俺は知り、お前は知らない| Bitter Realizations| 我知你所不知|[BV17h411Z7br](https://www.bilibili.com/video/BV17h411Z7br/)|
 |190|もう一人のシャロン| Sharena's Counterpart| 另一個夏蓉||
 |191|豪放なる重騎士| Large Armor, Larger Heart| 豪放的重騎士||
 |192|己が影を追って| One's Own Shadow| 追逐自己的影子||
 |193|三姉妹の次女| Middle Sister| 三姊妹中的次女||
-|194|せめて、君たちは| If Not I, Then You...| 至少你們……||
-|195|私に従え| Obey Me| 服從我||
-|196|あの丘で共に| On That Hill, Together| 在那座山丘上比肩||
+|194|せめて、君たちは| If Not I, Then You...| 至少你們……|[BV12f4y1X7Dp](https://www.bilibili.com/video/BV12f4y1X7Dp/)|
+|195|私に従え| Obey Me| 服從我|[BV19A411a7bM](https://www.bilibili.com/video/BV19A411a7bM/)|
+|196|あの丘で共に| On That Hill, Together| 在那座山丘上比肩|[BV1ph411Z7t2](https://www.bilibili.com/video/BV1ph411Z7t2/)|
 |197|玩弄されるもの| Mere Playthings| 被玩弄之人||
 |198|あなたを殺す| Don’t Struggle| 殺了你||
-|199|死の王ヘル| Ruler of the Dead| 死之王赫爾||
-|200|眠り病| Sleep Sickness| 睡眠病||
+|199|死の王ヘル| Ruler of the Dead| 死之王赫爾|[BV1c54y1D7fT](https://www.bilibili.com/video/BV1c54y1D7fT/)|
+|200|眠り病| Sleep Sickness| 睡眠病|[BV1B54y1S7eM](https://www.bilibili.com/video/BV1B54y1S7eM/)|
 |201|それはあたかも現実のよう| Reflections of Reality| 那也宛如現實||
 |202|見ている間はそれと気づかず| A Change Unnoticed| 看時尚未察覺||
 |203|目覚めてはじめてそれと知る| Waking Realization| 醒後方才知曉||
 |204|眠れる者の世界、それが| In a Sleeping World| 那是沉睡者的世界||
-|205|夢の迷い子| Lost in a Dream| 在夢中迷途之人||
+|205|夢の迷い子| Lost in a Dream| 在夢中迷途之人|[BV1UC4y1b7iG](https://www.bilibili.com/video/BV1UC4y1b7iG/)|
 |206|智将の憤懣| General's Scorn| 智將的憤懣||
 |207|剣士の悔恨| Swordmaster's Regret| 劍士的悔恨||
-|208|女神の忘失| Mistress's Loss| 女神的遺忘||
-|209|夢の中の夢へ| Deeper and Deeper| 前往夢中夢||
-|210|目覚めを告げるもの| A Rousing Blast| 宣告覺醒之物||
+|208|女神の忘失| Mistress's Loss| 女神的遺忘|[BV1FA411e7Kq](https://www.bilibili.com/video/BV1FA411e7Kq/)|
+|209|夢の中の夢へ| Deeper and Deeper| 前往夢中夢|[BV1aZ4y1M7WT](https://www.bilibili.com/video/BV1aZ4y1M7WT/)|
+|210|目覚めを告げるもの| A Rousing Blast| 宣告覺醒之物|[BV1BK411T71N](https://www.bilibili.com/video/BV1BK411T71N/)|
 |211|妹王女の懐旧| Adopted Fondness| 王妹的懷舊||
 |212|娘の母恋い| Motherly Instincts| 女兒的愛母之情||
-|213|勇者の心奥| The Hero Inside| 勇者的內心深處||
-|214|友は遠く| A Distant Friend| 遠離的朋友||
-|215|人に見せる夢は| Seen in Dreams| 使人所作之夢為||
+|213|勇者の心奥| The Hero Inside| 勇者的內心深處|[BV1z54118756](https://www.bilibili.com/video/BV1z54118756/)|
+|214|友は遠く| A Distant Friend| 遠離的朋友|[BV19A411Y7oT](https://www.bilibili.com/video/BV19A411Y7oT/)|
+|215|人に見せる夢は| Seen in Dreams| 使人所作之夢為|[BV14541187j4](https://www.bilibili.com/video/BV14541187j4/)|
 |216|幼き竜の追憶| Dragon's Hearkening| 幼龍的追憶||
 |217|イリア騎士の決意| Ilian Determination| 伊利亞騎士的決心||
 |218|密偵の未来| Spies' Future| 密探的未來||
-|219|響き渡る音色| Resounding Blow| 迴盪的音色||
+|219|響き渡る音色| Resounding Blow| 迴盪的音色|[BV1g54y1i7Rm](https://www.bilibili.com/video/BV1g54y1i7Rm/)|
 |220|その名を知る者は| Recalling Your Name| 知曉其名者||
 |221|少女の願い| A Lady's Wish| 少女的心願||
 |222|優等生の溜息| Virtuoso Sigh| 模範生的嘆息||
@@ -230,22 +230,22 @@
 |227|星竜の誓い| Astral Dragon's Oath| 星龍的誓言||
 |228|心寂しき娘| Daughter's Loneliness| 心靈寂寞的女孩||
 |229|思い出の友| Memory of a Friend| 回憶中的好友||
-|230|白い夢| Daydream| 白色夢境||
+|230|白い夢| Daydream| 白色夢境|[BV1G54y1U7ja](https://www.bilibili.com/video/BV1G54y1U7ja/)|
 |231|心よぎる名前| Touch of His Name| 掠過心頭的名字||
 |232|二つの心宿す者| He of Two Hearts| 棲宿雙心者||
-|233|心奥の戦い| The War Within| 內心深處的戰鬥||
-|234|現と夢を分かつ赤| Red Horizon| 劃分現實與夢境的赤紅||
+|233|心奥の戦い| The War Within| 內心深處的戰鬥|[BV1qt4y1D7iM](https://www.bilibili.com/video/BV1qt4y1D7iM/)|
+|234|現と夢を分かつ赤| Red Horizon| 劃分現實與夢境的赤紅|[BV1qt4y1D7iM](https://www.bilibili.com/video/BV1qt4y1D7iM/)|
 |235|甘やかな蜜の匂い| Nectar's Sweet Scent| 甜蜜香氣||
 |236|女王の理想| Exalt's Ideals| 女王的理想||
 |237|とりかえっこあそび| Playing Changelings| 交換遊戲||
 |238|武将の葛藤| General's Conflict| 武將的內心糾葛||
-|239|誰からも愛されない子| Child Left Unloved| 沒有人愛的孩子||
+|239|誰からも愛されない子| Child Left Unloved| 沒有人愛的孩子|[BV12V411z7N6](https://www.bilibili.com/video/BV12V411z7N6/)|
 |240|小さな姉妹の声| Little Sisters' Voice| 幼小姊妹的聲音||
 |241|盗賊の改心| Rogue's Redemption| 改過自新的盜賊||
 |242|影の英雄の誓い| A Shadow's Vow| 影之英雄的誓言||
 |243|虐げられる子たち| Agony of Youth| 受虐的孩子們||
-|244|すべての夢の王| Over All Dreams| 萬夢之王||
-|破·上|我は汝を召喚す| "I summon thee!"| 吾將召喚汝前來||
+|244|すべての夢の王| Over All Dreams| 萬夢之王|[BV1MZ4y1K7ei](https://www.bilibili.com/video/BV1MZ4y1K7ei/)|
+|破·上|我は汝を召喚す| "I summon thee!"| 吾將召喚汝前來|[BV1fh411d7hq](https://www.bilibili.com/video/BV1fh411d7hq/)|
 |破·下|伝承に曰く| The Legend| 傳說有云||
 |247|いつか大人になったら| Having Grown| 等到長大之後||
 |248|ファーガス王の道| Path of Faerghus| 法嘉斯王的道路||
