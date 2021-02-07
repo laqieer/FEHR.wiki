@@ -1,79 +1,79 @@
 |Chapter|Japanese Title|English Title|Chinese title|Video|
 |---|---|---|---|---|
-|序|至天の世界| World of Zenith| 至天世界||
-|1|汝が力を示せ| Proof of Power| 示汝之力||
-|2|英雄相争う| Heroes in Battle| 英雄相爭||
-|3|紋章の試練| Mystery Trial| 紋章考驗||
-|4|不屈なる猛者| Willful Warrior| 不屈猛者||
-|5|光と風| Wind and Light| 光與風||
-|6|赤と緑の双騎| Dual Cavaliers| 赤綠雙騎||
-|7|紋章の王子| Prince of Mystery| 紋章王子||
-|8|暗夜の試練| Conquest Trial| 暗夜考驗||
-|9|可憐な妹王女| Lovely Bloom| 可愛的王妹||
-|10|冷酷な弟王子| Callous Prince| 冷酷的王弟||
-|11|妖艶な姉王女| Bewitching Princess| 妖豔的王姐||
-|12|暗夜の王子| Prince of Conquest| 暗夜王子||
-|13|封印の試練| Binding Trial| 封印考驗||
-|14|高貴なる者| Two Noblewomen| 高貴之人||
-|15|砂漠に住まう竜| Desert Dragons| 盤踞沙漠之龍||
-|16|風変わりな親子| Quirky Family| 古怪親子||
-|17|封印の公子| Nobles of Binding| 封印勳爵||
-|18|覚醒の試練| Awakening Trial| 覺醒考驗||
-|19|踊り子と剣士| Blade and Dancer| 舞孃與劍客||
-|20|包囲作戦| Big Ambush| 包圍戰||
-|21|強き村人| Surprising Villager| 堅強的村民||
-|22|覚醒の王子| Prince of Awakening| 覺醒王子||
-|23|紋章再び| Return to Mystery| 紋章重現||
-|24|要塞の姫君| Captive Princess| 要塞的公主||
-|25|挟撃| No Way Out| 夾擊||
-|26|三姉妹、舞う| Three Sisters Fly| 三姊妹，飛舞空中||
-|27|神竜の王女| Divine Dragon Princess| 神龍公主||
-|28|白夜の試練| Birthright Trial| 白夜考驗||
-|29|ひねくれ屋な弟王子| Vain Prince| 彆扭的王弟||
-|30|実直な姉王女| Blunt Princess| 耿直的王姐||
-|31|内気な妹王女| Shy Princess| 內向的王妹||
-|32|白夜の王子| Prince of Birthright| 白夜王子||
-|33|烈火の試練| Blazing Trial| 烈火考驗||
-|34|公子二人| Two Noblemen| 兩位勳爵||
-|35|迷宮に惑う| Baffling Labyrinth| 迷宮眩惑||
-|36|守護者は揺らがず| The Guardian| 守護者不動如山||
-|37|烈火の公子| Blazing Noblemen| 烈火勳爵||
-|38|物陰に潜みて| Sinister Shadow| 潛伏暗處||
-|39|渓谷に臥す竜| Napping Dragon| 溪谷臥龍||
-|40|貴族的な迎撃| Ravishing Battle| 貴族式的迎擊||
-|41|帰還せし神竜| Divine Dragon Returns| 神龍歸來||
-|42|未来を知る王女| Future Princess| 知曉未來的公主||
-|43|野望と忠義| Loyalty and Ambition| 野心與忠義||
-|44|王道と邪道| Nobility and Vanity| 王道與邪道||
-|45|蒼鴉は見つめる| The Blue Crow| 蒼鴉凝視||
-|46|難攻不落| The Unknown| 難攻不下||
-|47|死の皇女| Princess of Death| 死之公主||
-|48|蒼炎の傭兵団| Radiant Mercenaries| 蒼炎傭兵團||
-|49|誇り高き副長| A Mercenary's Pride| 心高氣傲的副團長||
-|50|帝国の皇子| The Imperial Prince| 帝國皇子||
-|51|最後の砦| The Last Line of Defense| 最後堡壘||
-|52|蒼炎の勇者| Radiant Hero| 蒼炎勇者||
-|53|慈愛の王女| Caring Princess| 慈悲的公主||
-|54|海戦| Pirates!| 海戰||
-|55|恐怖の山| The Mountain of Fear| 恐怖之山||
-|56|海戦再び| More Pirates!| 海戰重現||
-|57|呪詛の領域| The Dark Domain| 詛咒領域||
-|58|水門| Battle at the Sluice Gate| 水閘||
-|59|仇敵を追って| A Desperate Pursuit| 追擊仇敵||
-|60|砂漠の砦| Desert Stronghold Siege| 沙漠堡壘||
-|61|女神の神殿| Before the Goddess| 女神的神殿||
-|62|帝国皇子ブルーノ| The Mask Cracks| 帝國皇子布魯諾||
-|63|仮面の裏で| Bruno's Secret| 面具底下||
-|64|三隻の船| A Triple Decker| 三艘船||
-|65|港町の死闘| Shadow over the Port| 港都死鬥||
-|66|全軍激突| Armies Clash| 全軍激戰||
-|67|友との再会| A Bond Renewed| 與好友重逢||
-|68|いにしえより目覚めし| Awakening Ancient Power| 自遠古甦醒||
-|69|刃の儀式| The Rite of Blades| 刃之儀式||
-|70|その炎、不死にして不滅| Undying Flame| 那火焰，不死不滅||
-|71|山は焼け、木は倒れ| Mountains Burn| 山燃樹倒||
-|72|水は乾き、海は呑まれ| Steam Billows| 水枯海竭||
-|73|天は焦げ、月は堕ちる| Stars Become Cinders| 天焦月落||
+|序|至天の世界| World of Zenith| 至天世界|[BV1RV411a71E](https://www.bilibili.com/video/BV1RV411a71E/)|
+|1|汝が力を示せ| Proof of Power| 示汝之力|[BV1Rt4y1a7oK](https://www.bilibili.com/video/BV1Rt4y1a7oK/)|
+|2|英雄相争う| Heroes in Battle| 英雄相爭|[BV1My4y1q7kd](https://www.bilibili.com/video/BV1My4y1q7kd/)|
+|3|紋章の試練| Mystery Trial| 紋章考驗|[BV1Pa4y1W71n](https://www.bilibili.com/video/BV1Pa4y1W71n/)|
+|4|不屈なる猛者| Willful Warrior| 不屈猛者|[BV1dt4y1a7yF](https://www.bilibili.com/video/BV1dt4y1a7yF/)|
+|5|光と風| Wind and Light| 光與風|[BV1ZT4y1T7iA](https://www.bilibili.com/video/BV1ZT4y1T7iA/)|
+|6|赤と緑の双騎| Dual Cavaliers| 赤綠雙騎|[BV1Pp4y1z73j](https://www.bilibili.com/video/BV1Pp4y1z73j/)|
+|7|紋章の王子| Prince of Mystery| 紋章王子|[BV1Yv411t72o](https://www.bilibili.com/video/BV1Yv411t72o/)|
+|8|暗夜の試練| Conquest Trial| 暗夜考驗|[BV1yt4y1Y73N](https://www.bilibili.com/video/BV1yt4y1Y73N/)|
+|9|可憐な妹王女| Lovely Bloom| 可愛的王妹|[BV1mX4y1M7b5](https://www.bilibili.com/video/BV1mX4y1M7b5/)|
+|10|冷酷な弟王子| Callous Prince| 冷酷的王弟|[BV1wz4y1C7CA](https://www.bilibili.com/video/BV1wz4y1C7CA/)|
+|11|妖艶な姉王女| Bewitching Princess| 妖豔的王姐|[BV1k54y147h1](https://www.bilibili.com/video/BV1k54y147h1/)|
+|12|暗夜の王子| Prince of Conquest| 暗夜王子|[BV145411G7wA](https://www.bilibili.com/video/BV145411G7wA/)|
+|13|封印の試練| Binding Trial| 封印考驗|[BV1Pt4y1k7Li](https://www.bilibili.com/video/BV1Pt4y1k7Li/)|
+|14|高貴なる者| Two Noblewomen| 高貴之人|[BV1Lz4y1C7JC](https://www.bilibili.com/video/BV1Lz4y1C7JC/)|
+|15|砂漠に住まう竜| Desert Dragons| 盤踞沙漠之龍|[BV1Za411F75T](https://www.bilibili.com/video/BV1Za411F75T/)|
+|16|風変わりな親子| Quirky Family| 古怪親子|[BV1DK41137cr](https://www.bilibili.com/video/BV1DK41137cr/)|
+|17|封印の公子| Nobles of Binding| 封印勳爵|[BV1n5411G7yZ](https://www.bilibili.com/video/BV1n5411G7yZ/)|
+|18|覚醒の試練| Awakening Trial| 覺醒考驗|[BV1iZ4y1g7CV](https://www.bilibili.com/video/BV1iZ4y1g7CV/)|
+|19|踊り子と剣士| Blade and Dancer| 舞孃與劍客|[BV1BZ4y1g7G3](https://www.bilibili.com/video/BV1BZ4y1g7G3/)|
+|20|包囲作戦| Big Ambush| 包圍戰|[BV1xZ4y1g75L](https://www.bilibili.com/video/BV1xZ4y1g75L/)|
+|21|強き村人| Surprising Villager| 堅強的村民|[BV1Tz4y1C7Yw](https://www.bilibili.com/video/BV1Tz4y1C7Yw/)|
+|22|覚醒の王子| Prince of Awakening| 覺醒王子|[BV1MX4y1u73Y](https://www.bilibili.com/video/BV1MX4y1u73Y/)|
+|23|紋章再び| Return to Mystery| 紋章重現|[BV1Kh411f7q8](https://www.bilibili.com/video/BV1Kh411f7q8/)|
+|24|要塞の姫君| Captive Princess| 要塞的公主|[BV1WX4y1u7XE](https://www.bilibili.com/video/BV1WX4y1u7XE/)|
+|25|挟撃| No Way Out| 夾擊|[BV1qK4y1L7B3](https://www.bilibili.com/video/BV1qK4y1L7B3/)|
+|26|三姉妹、舞う| Three Sisters Fly| 三姊妹，飛舞空中|[BV1y64y1f7b4](https://www.bilibili.com/video/BV1y64y1f7b4/)|
+|27|神竜の王女| Divine Dragon Princess| 神龍公主|[BV1JK411G7jn](https://www.bilibili.com/video/BV1JK411G7jn/)|
+|28|白夜の試練| Birthright Trial| 白夜考驗|[BV1aa4y1H7dM](https://www.bilibili.com/video/BV1aa4y1H7dM/)|
+|29|ひねくれ屋な弟王子| Vain Prince| 彆扭的王弟|[BV1vX4y1T7MS](https://www.bilibili.com/video/BV1vX4y1T7MS/)|
+|30|実直な姉王女| Blunt Princess| 耿直的王姐|[BV1K54y1x7FB](https://www.bilibili.com/video/BV1K54y1x7FB/)|
+|31|内気な妹王女| Shy Princess| 內向的王妹|[BV1Pp4y1B7qW](https://www.bilibili.com/video/BV1Pp4y1B7qW/)|
+|32|白夜の王子| Prince of Birthright| 白夜王子|[BV1R64y1o7vj](https://www.bilibili.com/video/BV1R64y1o7vj/)|
+|33|烈火の試練| Blazing Trial| 烈火考驗|[BV1mT4y1K77q](https://www.bilibili.com/video/BV1mT4y1K77q/)|
+|34|公子二人| Two Noblemen| 兩位勳爵|[BV1ot4y1k7FT](https://www.bilibili.com/video/BV1ot4y1k7FT/)|
+|35|迷宮に惑う| Baffling Labyrinth| 迷宮眩惑|[BV1pK411g7Qa](https://www.bilibili.com/video/BV1pK411g7Qa/)|
+|36|守護者は揺らがず| The Guardian| 守護者不動如山|[BV1664y1o7R2](https://www.bilibili.com/video/BV1664y1o7R2/)|
+|37|烈火の公子| Blazing Noblemen| 烈火勳爵|[BV1Wh411f7DM](https://www.bilibili.com/video/BV1Wh411f7DM/)|
+|38|物陰に潜みて| Sinister Shadow| 潛伏暗處|[BV19v411s7pB](https://www.bilibili.com/video/BV19v411s7pB/)|
+|39|渓谷に臥す竜| Napping Dragon| 溪谷臥龍|[BV1DX4y1T7MA](https://www.bilibili.com/video/BV1DX4y1T7MA/)|
+|40|貴族的な迎撃| Ravishing Battle| 貴族式的迎擊|[BV1uK4y1W7ky](https://www.bilibili.com/video/BV1uK4y1W7ky/)|
+|41|帰還せし神竜| Divine Dragon Returns| 神龍歸來|[BV18y4y1v7ch](https://www.bilibili.com/video/BV18y4y1v7ch/)|
+|42|未来を知る王女| Future Princess| 知曉未來的公主|[BV1Af4y1y724](https://www.bilibili.com/video/BV1Af4y1y724/)|
+|43|野望と忠義| Loyalty and Ambition| 野心與忠義|[BV1Kh41127XM](https://www.bilibili.com/video/BV1Kh41127XM/)|
+|44|王道と邪道| Nobility and Vanity| 王道與邪道|[BV19K4y1p7Cb](https://www.bilibili.com/video/BV19K4y1p7Cb/)|
+|45|蒼鴉は見つめる| The Blue Crow| 蒼鴉凝視|[BV14y4y1v7Rp](https://www.bilibili.com/video/BV14y4y1v7Rp/)|
+|46|難攻不落| The Unknown| 難攻不下|[BV17X4y1M7Gt](https://www.bilibili.com/video/BV17X4y1M7Gt/)|
+|47|死の皇女| Princess of Death| 死之公主|[BV17X4y1M7Gt](https://www.bilibili.com/video/BV17X4y1M7Gt/)|
+|48|蒼炎の傭兵団| Radiant Mercenaries| 蒼炎傭兵團|[BV1it4y1r7ft](https://www.bilibili.com/video/BV1it4y1r7ft/)|
+|49|誇り高き副長| A Mercenary's Pride| 心高氣傲的副團長|[BV18r4y1T7Ga](https://www.bilibili.com/video/BV18r4y1T7Ga/)|
+|50|帝国の皇子| The Imperial Prince| 帝國皇子|[BV1Da4y1n7FX](https://www.bilibili.com/video/BV1Da4y1n7FX/)|
+|51|最後の砦| The Last Line of Defense| 最後堡壘|[BV1my4y127H8](https://www.bilibili.com/video/BV1my4y127H8/)|
+|52|蒼炎の勇者| Radiant Hero| 蒼炎勇者|[BV15f4y1y7jq](https://www.bilibili.com/video/BV15f4y1y7jq/)|
+|53|慈愛の王女| Caring Princess| 慈悲的公主|[BV1GT4y1K7EM](https://www.bilibili.com/video/BV1GT4y1K7EM/)|
+|54|海戦| Pirates!| 海戰|[BV1eK4y1W7HV](https://www.bilibili.com/video/BV1eK4y1W7HV/)|
+|55|恐怖の山| The Mountain of Fear| 恐怖之山|[BV1qh411279p](https://www.bilibili.com/video/BV1qh411279p/)|
+|56|海戦再び| More Pirates!| 海戰重現|[BV16o4y1o7Cq](https://www.bilibili.com/video/BV16o4y1o7Cq/)|
+|57|呪詛の領域| The Dark Domain| 詛咒領域|[BV1z54y1s7Yz](https://www.bilibili.com/video/BV1z54y1s7Yz/)|
+|58|水門| Battle at the Sluice Gate| 水閘|[BV1pK4y1W7Zz](https://www.bilibili.com/video/BV1pK4y1W7Zz/)|
+|59|仇敵を追って| A Desperate Pursuit| 追擊仇敵|[BV15r4y1M76v](https://www.bilibili.com/video/BV15r4y1M76v/)|
+|60|砂漠の砦| Desert Stronghold Siege| 沙漠堡壘|[BV1pT4y1K7Zi](https://www.bilibili.com/video/BV1pT4y1K7Zi/)|
+|61|女神の神殿| Before the Goddess| 女神的神殿|[BV1LT4y1P7jq](https://www.bilibili.com/video/BV1LT4y1P7jq/)|
+|62|帝国皇子ブルーノ| The Mask Cracks| 帝國皇子布魯諾|[BV1yf4y1k72m](https://www.bilibili.com/video/BV1yf4y1k72m/)|
+|63|仮面の裏で| Bruno's Secret| 面具底下|[BV1YU4y147zr](https://www.bilibili.com/video/BV1YU4y147zr/)|
+|64|三隻の船| A Triple Decker| 三艘船|[BV1WN411o7A9](https://www.bilibili.com/video/BV1WN411o7A9/)|
+|65|港町の死闘| Shadow over the Port| 港都死鬥|[BV1ut4y1B7wV](https://www.bilibili.com/video/BV1ut4y1B7wV/)|
+|66|全軍激突| Armies Clash| 全軍激戰|[BV1kv411s7nt](https://www.bilibili.com/video/BV1kv411s7nt/)|
+|67|友との再会| A Bond Renewed| 與好友重逢|[BV1c54y1W7BQ](https://www.bilibili.com/video/BV1c54y1W7BQ/)|
+|68|いにしえより目覚めし| Awakening Ancient Power| 自遠古甦醒|[BV1oh411k754](https://www.bilibili.com/video/BV1oh411k754/)|
+|69|刃の儀式| The Rite of Blades| 刃之儀式|[BV1Nh41117FP](https://www.bilibili.com/video/BV1Nh41117FP/)|
+|70|その炎、不死にして不滅| Undying Flame| 那火焰，不死不滅|[BV1ty4y1n79n](https://www.bilibili.com/video/BV1ty4y1n79n/)|
+|71|山は焼け、木は倒れ| Mountains Burn| 山燃樹倒|[BV1Uv411e77d](https://www.bilibili.com/video/BV1Uv411e77d/)|
+|72|水は乾き、海は呑まれ| Steam Billows| 水枯海竭|[BV1gt4y1z75Y](https://www.bilibili.com/video/BV1gt4y1z75Y/)|
+|73|天は焦げ、月は堕ちる| Stars Become Cinders| 天焦月落|[BV1D5411J7ep](https://www.bilibili.com/video/BV1D5411J7ep/)|
 |74|霧の妖婦| Enchantress of the Mist| 霧之妖婦||
 |75|雪の娘| Lady of Snow| 雪之女||
 |76|白き夜の子ら| Children of the Light| 白夜的孩子們||
