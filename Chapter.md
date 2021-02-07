@@ -247,13 +247,13 @@
 |244|すべての夢の王| Over All Dreams| 萬夢之王|[BV1MZ4y1K7ei](https://www.bilibili.com/video/BV1MZ4y1K7ei/)|
 |破·上|我は汝を召喚す| "I summon thee!"| 吾將召喚汝前來|[BV1fh411d7hq](https://www.bilibili.com/video/BV1fh411d7hq/)|
 |破·下|伝承に曰く| The Legend| 傳說有云||
-|247|いつか大人になったら| Having Grown| 等到長大之後||
-|248|ファーガス王の道| Path of Faerghus| 法嘉斯王的道路||
-|249|パルミラ国王の道| Path of Almyra| 帕邁拉國王的道路||
-|250|アドラステア皇帝の道| Path of Adrestia| 阿德剌斯忒亞皇帝的道路||
-|251|ただ、愛してほしかった| To Feel Loved| 只是希望你愛著我||
-|252|終わっていない| Not Done Yet| 尚未終結||
-|253|ずっと泣いていた子| Cry for Help| 曾不停哭泣的孩子||
-|254|とりかえて、またとりかえて| Changing Exchange| 交換，再交換||
-|255|私の夢を| What I Dreamed Of| 我的夢||
-|256|すべてが始まった日| Where It Started| 那天是一切的開端||
+|245|いつか大人になったら| Having Grown| 等到長大之後||
+|246|ファーガス王の道| Path of Faerghus| 法嘉斯王的道路||
+|247|パルミラ国王の道| Path of Almyra| 帕邁拉國王的道路||
+|248|アドラステア皇帝の道| Path of Adrestia| 阿德剌斯忒亞皇帝的道路||
+|249|ただ、愛してほしかった| To Feel Loved| 只是希望你愛著我||
+|250|終わっていない| Not Done Yet| 尚未終結||
+|251|ずっと泣いていた子| Cry for Help| 曾不停哭泣的孩子||
+|252|とりかえて、またとりかえて| Changing Exchange| 交換，再交換||
+|253|私の夢を| What I Dreamed Of| 我的夢||
+|254|すべてが始まった日| Where It Started| 那天是一切的開端||
