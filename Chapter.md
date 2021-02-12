@@ -74,12 +74,12 @@
 |71|山は焼け、木は倒れ| Mountains Burn| 山燃樹倒|[BV1Uv411e77d](https://www.bilibili.com/video/BV1Uv411e77d/)|
 |72|水は乾き、海は呑まれ| Steam Billows| 水枯海竭|[BV1gt4y1z75Y](https://www.bilibili.com/video/BV1gt4y1z75Y/)|
 |73|天は焦げ、月は堕ちる| Stars Become Cinders| 天焦月落|[BV1D5411J7ep](https://www.bilibili.com/video/BV1D5411J7ep/)|
-|74|霧の妖婦| Enchantress of the Mist| 霧之妖婦||
-|75|雪の娘| Lady of Snow| 雪之女||
-|76|白き夜の子ら| Children of the Light| 白夜的孩子們||
-|77|黒き夜の子ら| Children of the Shadow| 黑夜的孩子們||
-|78|黒白の子ら| Shadows and Light| 黑白的孩子們||
-|79|炎の王| Ruler of Flame| 炎之王||
+|74|霧の妖婦| Enchantress of the Mist| 霧之妖婦|[BV1jv4y1Z7oi](https://www.bilibili.com/video/BV1jv4y1Z7oi/)|
+|75|雪の娘| Lady of Snow| 雪之女|[BV1DK4y1Q71W](https://www.bilibili.com/video/BV1DK4y1Q71W/)|
+|76|白き夜の子ら| Children of the Light| 白夜的孩子們|[BV1uz4y127ZD](https://www.bilibili.com/video/BV1uz4y127ZD/)|
+|77|黒き夜の子ら| Children of the Shadow| 黑夜的孩子們|[BV1GN411d7Xv](https://www.bilibili.com/video/BV1GN411d7Xv/)|
+|78|黒白の子ら| Shadows and Light| 黑白的孩子們|[BV1vV411i7hu](https://www.bilibili.com/video/BV1vV411i7hu/)|
+|79|炎の王| Ruler of Flame| 炎之王|[BV1bf4y1z7wA](https://www.bilibili.com/video/BV1bf4y1z7wA/)|
 |80|ニフルへの道| The Road to Nifl| 通往尼福爾之路||
 |81|銀の髪の乙女| The Silver-Haired Maiden| 銀髮少女||
 |82|奇妙な守護者| Ensnared by Beauty| 奇妙的守護者||
