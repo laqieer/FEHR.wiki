@@ -80,11 +80,11 @@
 |77|黒き夜の子ら| Children of the Shadow| 黑夜的孩子們|[BV1GN411d7Xv](https://www.bilibili.com/video/BV1GN411d7Xv/)|
 |78|黒白の子ら| Shadows and Light| 黑白的孩子們|[BV1vV411i7hu](https://www.bilibili.com/video/BV1vV411i7hu/)|
 |79|炎の王| Ruler of Flame| 炎之王|[BV1bf4y1z7wA](https://www.bilibili.com/video/BV1bf4y1z7wA/)|
-|80|ニフルへの道| The Road to Nifl| 通往尼福爾之路||
-|81|銀の髪の乙女| The Silver-Haired Maiden| 銀髮少女||
-|82|奇妙な守護者| Ensnared by Beauty| 奇妙的守護者||
-|83|異貌の騎士| A Menacing Swordsman| 異貌的騎士||
-|84|炎剣、地を薙ぐ| Steel Sears the Land| 炎劍　橫掃大地|[BV1wp4y1S7du](https://www.bilibili.com/video/BV1wp4y1S7du/)|
+|80|ニフルへの道| The Road to Nifl| 通往尼福爾之路|[BV1cp4y1W7V4](https://www.bilibili.com/video/BV1cp4y1W7V4/)|
+|81|銀の髪の乙女| The Silver-Haired Maiden| 銀髮少女|[BV1w54y1Y7nG](https://www.bilibili.com/video/BV1w54y1Y7nG/)|
+|82|奇妙な守護者| Ensnared by Beauty| 奇妙的守護者|[BV1Do4y197vR](https://www.bilibili.com/video/BV1Do4y197vR/)|
+|83|異貌の騎士| A Menacing Swordsman| 異貌的騎士|[BV1hh411r77z](https://www.bilibili.com/video/BV1hh411r77z/)|
+|84|炎剣、地を薙ぐ| Steel Sears the Land| 炎劍　橫掃大地|[BV1sz4y127dW](https://www.bilibili.com/video/BV1sz4y127dW/)|
 |85|守るべき人々のために| Protecting the People| 為了要守護的人們||
 |86|緋閃の女剣士| Crimson Flash| 緋閃女劍士||
 |87|光と影の王女| Princesses in Shadow| 光與影之公主||
