@@ -85,20 +85,20 @@
 |82|奇妙な守護者| Ensnared by Beauty| 奇妙的守護者|[BV1Do4y197vR](https://www.bilibili.com/video/BV1Do4y197vR/)|
 |83|異貌の騎士| A Menacing Swordsman| 異貌的騎士|[BV1hh411r77z](https://www.bilibili.com/video/BV1hh411r77z/)|
 |84|炎剣、地を薙ぐ| Steel Sears the Land| 炎劍　橫掃大地|[BV1sz4y127dW](https://www.bilibili.com/video/BV1sz4y127dW/)|
-|85|守るべき人々のために| Protecting the People| 為了要守護的人們||
-|86|緋閃の女剣士| Crimson Flash| 緋閃女劍士||
-|87|光と影の王女| Princesses in Shadow| 光與影之公主||
-|88|幼き竜人| The Young Dragon| 幼小的龍人||
-|89|灼熱の決断| Fiery Resolve| 灼熱的決斷||
-|90|雪原の追跡者| Snowfield Pursuit| 雪原的追跡者||
-|91|灰空に舞う魔女| Dance of the Witch| 灰空中飛舞的魔女||
-|92|邪竜目覚めし時| The Fell Dragon Rises| 邪龍甦醒之時||
-|93|暗黒皇帝| The Dark Emperor| 暗黑皇帝||
-|94|炎の狩人| Hunted by the Flames| 炎之狩獵者|[BV14D4y1Q7EY](https://www.bilibili.com/video/BV14D4y1Q7EY/)|
-|95|夢見る姿は彼方に| A Distant Dream| 遙不可及的夢中人||
-|96|聖痕の騎士| The Branded Knight| 聖痕騎士||
-|97|軍師の娘| The Tactician's Daughter| 軍師之女||
-|98|軍師の息子| The Tactician's Son| 軍師之子||
+|85|守るべき人々のために| Protecting the People| 為了要守護的人們|[BV1nv4y1Z79d](https://www.bilibili.com/video/BV1nv4y1Z79d/)|
+|86|緋閃の女剣士| Crimson Flash| 緋閃女劍士|[BV14f4y1z7gL](https://www.bilibili.com/video/BV14f4y1z7gL/)|
+|87|光と影の王女| Princesses in Shadow| 光與影之公主|[BV1YZ4y1A7Fh](https://www.bilibili.com/video/BV1YZ4y1A7Fh/)|
+|88|幼き竜人| The Young Dragon| 幼小的龍人|[BV13v411Y7cV](https://www.bilibili.com/video/BV13v411Y7cV/)|
+|89|灼熱の決断| Fiery Resolve| 灼熱的決斷|[BV12K4y1Q7rX](https://www.bilibili.com/video/BV12K4y1Q7rX/)|
+|90|雪原の追跡者| Snowfield Pursuit| 雪原的追跡者|[BV1gV411q7oA](https://www.bilibili.com/video/BV1gV411q7oA/)|
+|91|灰空に舞う魔女| Dance of the Witch| 灰空中飛舞的魔女|[BV1q5411N7V8](https://www.bilibili.com/video/BV1q5411N7V8/)|
+|92|邪竜目覚めし時| The Fell Dragon Rises| 邪龍甦醒之時|[BV1co4y1R7V2](https://www.bilibili.com/video/BV1co4y1R7V2/)|
+|93|暗黒皇帝| The Dark Emperor| 暗黑皇帝|[BV1Xp4y1n7A8](https://www.bilibili.com/video/BV1Xp4y1n7A8/)|
+|94|炎の狩人| Hunted by the Flames| 炎之狩獵者|[BV1JK4y1H7eR](https://www.bilibili.com/video/BV1JK4y1H7eR/)|
+|95|夢見る姿は彼方に| A Distant Dream| 遙不可及的夢中人|[BV1qV411e7kZ](https://www.bilibili.com/video/BV1qV411e7kZ/)|
+|96|聖痕の騎士| The Branded Knight| 聖痕騎士|[BV1a54y1Y7g4](https://www.bilibili.com/video/BV1a54y1Y7g4/)|
+|97|軍師の娘| The Tactician's Daughter| 軍師之女|[BV1Dv411Y7bL](https://www.bilibili.com/video/BV1Dv411Y7bL/)|
+|98|軍師の息子| The Tactician's Son| 軍師之子|[BV1GK4y1D7vS](https://www.bilibili.com/video/BV1GK4y1D7vS/)|
 |99|炎剣の鞘| Sheathed Steel| 炎劍之鞘|[BV1Bt4y197kP](https://www.bilibili.com/video/BV1Bt4y197kP/)|
 |100|夢は間近に| Echoing Dreams| 夢想近在咫尺||
 |101|魔道騎士の剣| Blade of the Mage Knight| 魔道騎士之劍||
