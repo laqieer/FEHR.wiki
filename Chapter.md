@@ -99,7 +99,7 @@
 |96|聖痕の騎士| The Branded Knight| 聖痕騎士|[BV1a54y1Y7g4](https://www.bilibili.com/video/BV1a54y1Y7g4/)|
 |97|軍師の娘| The Tactician's Daughter| 軍師之女|[BV1Dv411Y7bL](https://www.bilibili.com/video/BV1Dv411Y7bL/)|
 |98|軍師の息子| The Tactician's Son| 軍師之子|[BV1GK4y1D7vS](https://www.bilibili.com/video/BV1GK4y1D7vS/)|
-|99|炎剣の鞘| Sheathed Steel| 炎劍之鞘|[BV1Bt4y197kP](https://www.bilibili.com/video/BV1Bt4y197kP/)|
+|99|炎剣の鞘| Sheathed Steel| 炎劍之鞘|[BV1BX4y1F7qc](https://www.bilibili.com/video/BV1BX4y1F7qc/)|
 |100|夢は間近に| Echoing Dreams| 夢想近在咫尺||
 |101|魔道騎士の剣| Blade of the Mage Knight| 魔道騎士之劍||
 |102|不屈の意志| Indomitable Spirits| 不屈的意志||
