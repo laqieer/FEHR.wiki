@@ -100,7 +100,7 @@
 |97|軍師の娘| The Tactician's Daughter| 軍師之女|[BV1Dv411Y7bL](https://www.bilibili.com/video/BV1Dv411Y7bL/)|
 |98|軍師の息子| The Tactician's Son| 軍師之子|[BV1GK4y1D7vS](https://www.bilibili.com/video/BV1GK4y1D7vS/)|
 |99|炎剣の鞘| Sheathed Steel| 炎劍之鞘|[BV1BX4y1F7qc](https://www.bilibili.com/video/BV1BX4y1F7qc/)|
-|100|夢は間近に| Echoing Dreams| 夢想近在咫尺||
+|100|夢は間近に| Echoing Dreams| 夢想近在咫尺|[BV17q4y1W7os](https://www.bilibili.com/video/BV17q4y1W7os/)|
 |101|魔道騎士の剣| Blade of the Mage Knight| 魔道騎士之劍||
 |102|不屈の意志| Indomitable Spirits| 不屈的意志||
 |103|魔道騎士二人| Book and Blade| 兩位魔道騎士||
