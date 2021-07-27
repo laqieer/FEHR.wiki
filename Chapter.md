@@ -1,3 +1,7 @@
+[Space](https://space.bilibili.com/343025)
+[Channel](https://space.bilibili.com/343025/channel/detail?cid=193406)
+[Playlist](10581)
+
 |Chapter|Japanese Title|English Title|Chinese Title|Video|
 |---|---|---|---|---|
 |序|至天の世界| World of Zenith| 至天世界|[BV1RV411a71E](https://www.bilibili.com/video/BV1RV411a71E/)|
