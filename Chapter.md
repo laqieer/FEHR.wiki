@@ -107,15 +107,15 @@
 |98|軍師の息子| The Tactician's Son| 軍師之子|[BV1GK4y1D7vS](https://www.bilibili.com/video/BV1GK4y1D7vS/)|
 |99|炎剣の鞘| Sheathed Steel| 炎劍之鞘|[BV1BX4y1F7qc](https://www.bilibili.com/video/BV1BX4y1F7qc/)|
 |100|夢は間近に| Echoing Dreams| 夢想近在咫尺|[BV17q4y1W7os](https://www.bilibili.com/video/BV17q4y1W7os/)|
-|101|魔道騎士の剣| Blade of the Mage Knight| 魔道騎士之劍||
-|102|不屈の意志| Indomitable Spirits| 不屈的意志||
-|103|魔道騎士二人| Book and Blade| 兩位魔道騎士||
-|104|邂逅、そして| Snow and Ash| 邂逅之後|[BV1rT4y177qL](https://www.bilibili.com/video/BV1rT4y177qL/)|
-|105|氷の子はここに願う| Prayer of the Child of Ice| 冰之子在此祈求||
-|106|荒ぶる炎鎮める力を| Tame the Savage Flame| 抑制狂焰之力||
-|107|不死を殺し、不滅を滅す| Unquenchable, Undying| 殺死不死者、毀滅不滅者||
-|108|その力を、器に| Vessel Filled with Power| 願得此力，宿於此器||
-|109|氷の儀| Rite of Frost| 冰之儀式|[BV1Av411z72W](https://www.bilibili.com/video/BV1Av411z72W/)|
+|101|魔道騎士の剣| Blade of the Mage Knight| 魔道騎士之劍|[BV1HU4y1n7E7](https://www.bilibili.com/video/BV1HU4y1n7E7/)|
+|102|不屈の意志| Indomitable Spirits| 不屈的意志|[BV1N44y1m7jF](https://www.bilibili.com/video/BV1N44y1m7jF/)|
+|103|魔道騎士二人| Book and Blade| 兩位魔道騎士|[BV1oh411B7C5](https://www.bilibili.com/video/BV1oh411B7C5/)|
+|104|邂逅、そして| Snow and Ash| 邂逅之後|[BV1344y1m7TR](https://www.bilibili.com/video/BV1344y1m7TR/)|
+|105|氷の子はここに願う| Prayer of the Child of Ice| 冰之子在此祈求|[BV1mP4y147Ne](https://www.bilibili.com/video/BV1mP4y147Ne/)|
+|106|荒ぶる炎鎮める力を| Tame the Savage Flame| 抑制狂焰之力|[BV1wf4y1L73N](https://www.bilibili.com/video/BV1wf4y1L73N/)|
+|107|不死を殺し、不滅を滅す| Unquenchable, Undying| 殺死不死者、毀滅不滅者|[BV1Nv411J7cu](https://www.bilibili.com/video/BV1Nv411J7cu/)|
+|108|その力を、器に| Vessel Filled with Power| 願得此力，宿於此器|[BV1Ag41177Up](https://www.bilibili.com/video/BV1Ag41177Up/)|
+|109|氷の儀| Rite of Frost| 冰之儀式|[BV1pw411R7Sw](https://www.bilibili.com/video/BV1pw411R7Sw/)|
 |110|炎獄の門番| The Infernal Jailer| 炎獄的守衛||
 |111|魔剣の黒騎士| The Demon Sword| 魔劍的黑騎士||
 |112|雷神降り立つ| The Goddess of Thunder| 雷神降臨||
