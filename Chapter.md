@@ -116,16 +116,16 @@
 |107|不死を殺し、不滅を滅す| Unquenchable, Undying| 殺死不死者、毀滅不滅者|[BV1Nv411J7cu](https://www.bilibili.com/video/BV1Nv411J7cu/)|
 |108|その力を、器に| Vessel Filled with Power| 願得此力，宿於此器|[BV1Ag41177Up](https://www.bilibili.com/video/BV1Ag41177Up/)|
 |109|氷の儀| Rite of Frost| 冰之儀式|[BV1pw411R7Sw](https://www.bilibili.com/video/BV1pw411R7Sw/)|
-|110|炎獄の門番| The Infernal Jailer| 炎獄的守衛||
-|111|魔剣の黒騎士| The Demon Sword| 魔劍的黑騎士||
-|112|雷神降り立つ| The Goddess of Thunder| 雷神降臨||
-|113|炎の踊り子| Dancer of Flames| 炎之舞孃||
-|114|地獄の底| Into the Blaze| 地獄深淵|[BV1yz411e7Ge](https://www.bilibili.com/video/BV1yz411e7Ge/)|
-|115|王城攻略| To the Castle| 攻略王城|[BV1E5411e7qs](https://www.bilibili.com/video/BV1E5411e7qs/)|
-|116|場違いな探究者| Misplaced Wisdom| 格格不入的探究者||
-|117|牙の兄妹| Family of Fangs| 牙的兄妹||
-|118|剣姫| Sword Vassal| 劍姬||
-|119|炎の王、死す| The King's Demise| 炎之王，死亡|[BV1454y1q777](https://www.bilibili.com/video/BV1454y1q777/)|
+|110|炎獄の門番| The Infernal Jailer| 炎獄的守衛|[BV1zL411n7EY](https://www.bilibili.com/video/BV1zL411n7EY/)|
+|111|魔剣の黒騎士| The Demon Sword| 魔劍的黑騎士|[BV1Q44y117GH](https://www.bilibili.com/video/BV1Q44y117GH/)|
+|112|雷神降り立つ| The Goddess of Thunder| 雷神降臨|[BV1T44y127Uo](https://www.bilibili.com/video/BV1T44y127Uo/)|
+|113|炎の踊り子| Dancer of Flames| 炎之舞孃|[BV1p3411z7BA](https://www.bilibili.com/video/BV1p3411z7BA/)|
+|114|地獄の底| Into the Blaze| 地獄深淵|[BV1dL411n7oG](https://www.bilibili.com/video/BV1dL411n7oG/)|
+|115|王城攻略| To the Castle| 攻略王城|[BV1Xg411L7jy](https://www.bilibili.com/video/BV1Xg411L7jy/)|
+|116|場違いな探究者| Misplaced Wisdom| 格格不入的探究者|[BV1N64y1z7k7](https://www.bilibili.com/video/BV1N64y1z7k7/)|
+|117|牙の兄妹| Family of Fangs| 牙的兄妹|[BV1Wv411K7fP](https://www.bilibili.com/video/BV1Wv411K7fP/)|
+|118|剣姫| Sword Vassal| 劍姬|[BV18b4y127s2](https://www.bilibili.com/video/BV18b4y127s2/)|
+|119|炎の王、死す| The King's Demise| 炎之王，死亡|[BV1yQ4y1y7Lf](https://www.bilibili.com/video/BV1yQ4y1y7Lf/)|
 |120|敵の敵| The Enemy of My Enemy| 敵人的敵人||
 |121|花占いの行方| Flower Fortunes| 花占卜的去向|[BV1mv411i7Xo](https://www.bilibili.com/video/BV1mv411i7Xo/)|
 |122|地獄の底から| From the Depths of Hell| 來自地獄深淵|[BV1mv411i7Xo](https://www.bilibili.com/video/BV1mv411i7Xo/)|
