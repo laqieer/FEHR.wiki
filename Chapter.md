@@ -2,8 +2,6 @@
 
 [Channel](https://space.bilibili.com/343025/channel/detail?cid=193406)
 
-[Playlist](10581)
-
 |Chapter|Japanese Title|English Title|Chinese Title|Video|
 |---|---|---|---|---|
 |序|至天の世界| World of Zenith| 至天世界|[BV1RV411a71E](https://www.bilibili.com/video/BV1RV411a71E/)|
@@ -130,18 +128,18 @@
 |121|花占いの行方| Flower Fortunes| 花占卜的去向|[BV1G341127Ky](https://www.bilibili.com/video/BV1G341127Ky/)|
 |122|地獄の底から| From the Depths of Hell| 來自地獄深淵|[BV18Q4y1r7FR](https://www.bilibili.com/video/BV18Q4y1r7FR/)|
 |123|天空の舞踏| Dance in the Sky| 空中的舞會|[BV1nT4y1d7Pk](https://www.bilibili.com/video/BV1nT4y1d7Pk/)|
-|124|骨灰の谷| Burnt-Bone Gorge| 骨灰之谷|[BV1wi4y1371Z](https://www.bilibili.com/video/BV1wi4y1371Z/)|
-|125|疑心| Suspicion| 猜疑|[BV1ui4y137LQ](https://www.bilibili.com/video/BV1ui4y137LQ/)|
-|126|地の継承者| Scion of a Crusader| 地之繼承者||
-|127|這いずり彷徨う| Prowling Beast| 於底層徬徨||
-|128|風の継承者| Led by the Breeze| 風之繼承者|[BV1uV411r7d6](https://www.bilibili.com/video/BV1uV411r7d6/)|
-|129|裏切者は| The Traitor| 叛徒|[BV19t4y197en](https://www.bilibili.com/video/BV19t4y197en/)|
-|130|王女レーギャルン| Princess Laegjarn| 公主瑞瓦伽倫|[BV1xz4y1D7ff](https://www.bilibili.com/video/BV1xz4y1D7ff/)|
-|131|炎の贄たち| The Sacrifices| 炎之祭品||
-|132|氷の従者| Maid of Ice| 冰之侍從||
-|133|王女レーヴァテイン| Princess Laevatein| 公主瑞瓦提恩|[BV17k4y1B7xh](https://www.bilibili.com/video/BV17k4y1B7xh/)|
-|134|炎王スルト| Surtr, Ruler of Flame| 炎王斯爾特|[BV18z411v7Q9](https://www.bilibili.com/video/BV18z411v7Q9/)|
-|135|死者は昼歩く| The Dead Arrive| 流連的死者|[BV1ja4y1a7BC](https://www.bilibili.com/video/BV1ja4y1a7BC/)|
+|124|骨灰の谷| Burnt-Bone Gorge| 骨灰之谷|[BV1kr4y1r7Ve](https://www.bilibili.com/video/BV1kr4y1r7Ve/)|
+|125|疑心| Suspicion| 猜疑|[BV1Fq4y167Pr](https://www.bilibili.com/video/BV1Fq4y167Pr/)|
+|126|地の継承者| Scion of a Crusader| 地之繼承者|[BV1Jq4y1u73T](https://www.bilibili.com/video/BV1Jq4y1u73T/)|
+|127|這いずり彷徨う| Prowling Beast| 於底層徬徨|[BV1og411K7rr](https://www.bilibili.com/video/BV1og411K7rr/)|
+|128|風の継承者| Led by the Breeze| 風之繼承者|[BV11L411u7W5](https://www.bilibili.com/video/BV11L411u7W5/)|
+|129|裏切者は| The Traitor| 叛徒|[BV1LF411h7Lr](https://www.bilibili.com/video/BV1LF411h7Lr/)|
+|130|王女レーギャルン| Princess Laegjarn| 公主瑞瓦伽倫|[BV1Gf4y1M7gr](https://www.bilibili.com/video/BV1Gf4y1M7gr/)|
+|131|炎の贄たち| The Sacrifices| 炎之祭品|[BV1gg411T7mL](https://www.bilibili.com/video/BV1gg411T7mL/)|
+|132|氷の従者| Maid of Ice| 冰之侍從|[BV1Vr4y1y7vk](https://www.bilibili.com/video/BV1Vr4y1y7vk/)|
+|133|王女レーヴァテイン| Princess Laevatein| 公主瑞瓦提恩|[BV1sL4y1v7WL](https://www.bilibili.com/video/BV1sL4y1v7WL/)|
+|134|炎王スルト| Surtr, Ruler of Flame| 炎王斯爾特|[BV1YL4y1v7S6](https://www.bilibili.com/video/BV1YL4y1v7S6/)|
+|135|死者は昼歩く| The Dead Arrive| 流連的死者|[BV1wu411d7ug](https://www.bilibili.com/video/BV1wu411d7ug/)|
 |136|王国に差す影| Askr in Shadow| 侵入王國的黑影||
 |137|撃殺の剣士| Lethal Swordsman| 殺戮的劍士|[BV1kV411B7WK](https://www.bilibili.com/video/BV1kV411B7WK/)|
 |138|鏖殺の魔女| Omnicidal Witch| 滅絕的魔女|[BV1Qp4y1i7HW](https://www.bilibili.com/video/BV1Qp4y1i7HW/)|
