@@ -140,32 +140,32 @@
 |133|王女レーヴァテイン| Princess Laevatein| 公主瑞瓦提恩|[BV1sL4y1v7WL](https://www.bilibili.com/video/BV1sL4y1v7WL/)|
 |134|炎王スルト| Surtr, Ruler of Flame| 炎王斯爾特|[BV1YL4y1v7S6](https://www.bilibili.com/video/BV1YL4y1v7S6/)|
 |135|死者は昼歩く| The Dead Arrive| 流連的死者|[BV1wu411d7ug](https://www.bilibili.com/video/BV1wu411d7ug/)|
-|136|王国に差す影| Askr in Shadow| 侵入王國的黑影||
-|137|撃殺の剣士| Lethal Swordsman| 殺戮的劍士|[BV1kV411B7WK](https://www.bilibili.com/video/BV1kV411B7WK/)|
-|138|鏖殺の魔女| Omnicidal Witch| 滅絕的魔女|[BV1Qp4y1i7HW](https://www.bilibili.com/video/BV1Qp4y1i7HW/)|
-|139|優しき死神| Merciful Death| 溫柔的死神|[BV19a4y1a7b1](https://www.bilibili.com/video/BV19a4y1a7b1/)|
-|140|王命| The King's Order| 王命|[BV1a54y1q7Cx](https://www.bilibili.com/video/BV1a54y1q7Cx/)|
-|141|冥府より吹く風| The Tomb Exhales| 自冥界吹拂之風||
-|142|死者の道| Path of the Dead| 死者之路||
-|143|先行偵察| Courting Danger| 偵查前鋒||
-|144|王の姿| The Makings of a King| 王的姿態||
-|145|二十年前の傷痕| The Scar Remembers| 二十年前的傷痕|[BV1ZZ4y1u7jH](https://www.bilibili.com/video/BV1ZZ4y1u7jH/)|
-|146|凶兆の鴉王| The Ominous Raven| 凶兆的鴉王|[BV1D54y1q7XS](https://www.bilibili.com/video/BV1D54y1q7XS/)|
-|147|狼女王の牙| Fangs of the Wolf Queen| 狼女王之牙|[BV1cV411r7T8](https://www.bilibili.com/video/BV1cV411r7T8/)|
-|148|鷹王と白の王子| Hawk and Heron| 鷹王與純白王子||
-|149|死が、そこにいる| Close to Death| 死亡，就在該處|[BV1jK4y1x71a](https://www.bilibili.com/video/BV1jK4y1x71a/)|
-|150|定められた死| No Cheating Death| 被註定的死亡||
-|151|妖狐の親子| Kitsune Family| 妖狐親子||
-|152|ガルーの親子| Wolfskin Family| 加魯親子||
-|153|零れゆく砂| Running Out of Time| 散落之砂||
-|154|死が、迎えに来る| Death's Arrival| 當死亡來迎接|[BV1LD4y1D7AF](https://www.bilibili.com/video/BV1LD4y1D7AF/)|
-|155|失われたもの| Loss| 所失之物|[BV1Hp4y1i7Fs](https://www.bilibili.com/video/BV1Hp4y1i7Fs/)|
-|156|傭兵天馬騎士| Airborne Mercenary| 傭兵天馬騎士||
-|157|草原の戦士たち| Warriors of the Plains| 草原的戰士們||
-|158|魔竜の目覚め| The Demon Dragon Wakes| 魔龍甦醒||
-|159|死中に生を| Into the Gates| 死裡求生|[BV1Fk4y1m7pe](https://www.bilibili.com/video/BV1Fk4y1m7pe/)|
-|160|幾千の惨劇を| Tragedy upon Tragedy| 歷經無數慘劇||
-|161|獣戦士たち| Warriors of the Laguz| 獸戰士們||
+|136|王国に差す影| Askr in Shadow| 侵入王國的黑影|[BV1F3411E7g8](https://www.bilibili.com/video/BV1F3411E7g8/)|
+|137|撃殺の剣士| Lethal Swordsman| 殺戮的劍士|[BV1Sb4y1E7oK](https://www.bilibili.com/video/BV1Sb4y1E7oK/)|
+|138|鏖殺の魔女| Omnicidal Witch| 滅絕的魔女|[BV1WS4y1y7Jd](https://www.bilibili.com/video/BV1WS4y1y7Jd/)|
+|139|優しき死神| Merciful Death| 溫柔的死神|[BV1mS4y1y7Nt](https://www.bilibili.com/video/BV1mS4y1y7Nt/)|
+|140|王命| The King's Order| 王命|[BV1iY411t78u](https://www.bilibili.com/video/BV1iY411t78u/)|
+|141|冥府より吹く風| The Tomb Exhales| 自冥界吹拂之風|[BV19u411R7qs](https://www.bilibili.com/video/BV19u411R7qs/)|
+|142|死者の道| Path of the Dead| 死者之路|[BV1wu411d7SY](https://www.bilibili.com/video/BV1wu411d7SY/)|
+|143|先行偵察| Courting Danger| 偵查前鋒|[BV12q4y1F78P](https://www.bilibili.com/video/BV12q4y1F78P/)|
+|144|王の姿| The Makings of a King| 王的姿態|[BV1Gu411d7n4](https://www.bilibili.com/video/BV1Gu411d7n4/)|
+|145|二十年前の傷痕| The Scar Remembers| 二十年前的傷痕|[BV1iY411t7vD](https://www.bilibili.com/video/BV1iY411t7vD/)|
+|146|凶兆の鴉王| The Ominous Raven| 凶兆的鴉王|[BV1WF411H7JN](https://www.bilibili.com/video/BV1WF411H7JN/)|
+|147|狼女王の牙| Fangs of the Wolf Queen| 狼女王之牙|[BV1Y34y127wN](https://www.bilibili.com/video/BV1Y34y127wN/)|
+|148|鷹王と白の王子| Hawk and Heron| 鷹王與純白王子|[BV1VP4y1A74G](https://www.bilibili.com/video/BV1VP4y1A74G/)|
+|149|死が、そこにいる| Close to Death| 死亡，就在該處|[BV1xY411t7Hb](https://www.bilibili.com/video/BV1xY411t7Hb/)|
+|150|定められた死| No Cheating Death| 被註定的死亡|[BV1xS4y1y7jG](https://www.bilibili.com/video/BV1xS4y1y7jG/)|
+|151|妖狐の親子| Kitsune Family| 妖狐親子|[BV1j34y1y76t](https://www.bilibili.com/video/BV1j34y1y76t/)|
+|152|ガルーの親子| Wolfskin Family| 加魯親子|[BV1XT4y1k7aA](https://www.bilibili.com/video/BV1XT4y1k7aA/)|
+|153|零れゆく砂| Running Out of Time| 散落之砂|[BV1a5411Z7BY](https://www.bilibili.com/video/BV1a5411Z7BY/)|
+|154|死が、迎えに来る| Death's Arrival| 當死亡來迎接|[BV1Ab4y1t7o5](https://www.bilibili.com/video/BV1Ab4y1t7o5/)|
+|155|失われたもの| Loss| 所失之物|[BV13u411X7tV](https://www.bilibili.com/video/BV13u411X7tV/)|
+|156|傭兵天馬騎士| Airborne Mercenary| 傭兵天馬騎士|[BV1jS4y1k7kV](https://www.bilibili.com/video/BV1jS4y1k7kV/)|
+|157|草原の戦士たち| Warriors of the Plains| 草原的戰士們|[BV1Gu411X7uP](https://www.bilibili.com/video/BV1Gu411X7uP/)|
+|158|魔竜の目覚め| The Demon Dragon Wakes| 魔龍甦醒|[BV1Yq4y1t7sU](https://www.bilibili.com/video/BV1Yq4y1t7sU/)|
+|159|死中に生を| Into the Gates| 死裡求生|[BV1Em4y1R7ZF](https://www.bilibili.com/video/BV1Em4y1R7ZF/)|
+|160|幾千の惨劇を| Tragedy upon Tragedy| 歷經無數慘劇|[BV1Eu411D7iF](https://www.bilibili.com/video/BV1Eu411D7iF/)|
+|161|獣戦士たち| Warriors of the Laguz| 獸戰士們|[BV1aF41137JP](https://www.bilibili.com/video/BV1aF41137JP/)|
 |162|再びの死| Death Visits Again| 再次死亡|[BV1xf4y1R7Zh](https://www.bilibili.com/video/BV1xf4y1R7Zh/)|
 |163|獅子王咆哮す| Hear the Lion's Roar| 獅子王咆哮||
 |164|アスクの血脈| The Blood of Askr| 亞斯克的血脈||
