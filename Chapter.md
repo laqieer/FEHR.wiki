@@ -166,7 +166,7 @@
 |159|死中に生を| Into the Gates| 死裡求生|[BV1Em4y1R7ZF](https://www.bilibili.com/video/BV1Em4y1R7ZF/)|
 |160|幾千の惨劇を| Tragedy upon Tragedy| 歷經無數慘劇|[BV1Eu411D7iF](https://www.bilibili.com/video/BV1Eu411D7iF/)|
 |161|獣戦士たち| Warriors of the Laguz| 獸戰士們|[BV1aF41137JP](https://www.bilibili.com/video/BV1aF41137JP/)|
-|162|再びの死| Death Visits Again| 再次死亡|[BV1xf4y1R7Zh](https://www.bilibili.com/video/BV1xf4y1R7Zh/)|
+|162|再びの死| Death Visits Again| 再次死亡|[BV1VL4y1j7R1](https://www.bilibili.com/video/BV1VL4y1j7R1)|
 |163|獅子王咆哮す| Hear the Lion's Roar| 獅子王咆哮||
 |164|アスクの血脈| The Blood of Askr| 亞斯克的血脈||
 |165|いつか見た景色| Familiar Scenery| 似曾相識的景色||
