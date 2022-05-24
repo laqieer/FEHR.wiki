@@ -261,3 +261,114 @@
 |252|とりかえて、またとりかえて| Changing Exchange| 交換，再交換||
 |253|私の夢を| What I Dreamed Of| 我的夢||
 |254|すべてが始まった日| Where It Started| 那天是一切的開端||
+|255 | 鋼の世界 | World of Steel | 鋼鐵世界 |  |
+|256 | 聖教会の妹 | Sister of the Church | 聖教會的妹妹 |  |
+|257 | 聖教会の兄 | Brother of the Church | 聖教會的哥哥 |  |
+|258 | 守ってあげたかった | All to Protect Her | 明明還想守護 |  |
+|259 | あなたは誰 | Who Are You? | 你是誰 |  |
+|260 | それはあたかも夢のよう | Like a Dream | 那也宛如夢境 |  |
+|261 | 日々繰り返しそれは現れ | Again and Again | 日復一日，終將顯現 |  |
+|262 | それこそ真と信じるが | Facing Reality | 深信將會成真 |  |
+|263 | それを確かめる術はない | That Sleep of Death | 無法確認 |  |
+|264 | 夢の終焉を告げる世界、それが | The Waking World | 夢境終結的世界 |  |
+|265 | 機械仕掛けの王女 | Princess ex Machina | 操縱機械的公主 |  |
+|266 | 曠野の王 | King of Desolation | 曠野之王 |  |
+|267 | 道を拓く鍵は | Insight and Inroads | 開拓道路的關鍵 |  |
+|268 | 王女の迷い | Wavering Resolve | 公主的迷惘 |  |
+|269 | 王国の兄妹 | Royal Family | 王國兄妹 |  |
+|270 | すれ違う想い | Conflicting Feelings | 相違的心意 |  |
+|271 | 虎目石の野心 | Tiger-Eye Ambition | 虎眼石的野心 |  |
+|272 | 蛍石の誓い | Fluorspar Fealty | 螢石的誓言 |  |
+|273 | 黒曜石の忠義 | Obsidian Honor | 黑曜石的忠義 |  |
+|274 | お前なんかいらない | Useless Gestures | 才不需要妳 |  |
+|275 | 求めるものは | Key Ingredient | 所求之物 |  |
+|276 | アルスターの王女 | Princess of Ulster | 阿爾斯特的公主 |  |
+|277 | ロプトの姫 | Lady of Loptr | 羅普托的公主 |  |
+|278 | 誓いの魔道士 | A Mage's Oath | 起誓的魔道士 |  |
+|279 | 王と賢者 | King and Sage | 王與賢者 |  |
+|280 | 幼き賢者 | Youthful Sage | 幼小的賢者 |  |
+|281 | シレジアの誇り | Pride of Silesse | 西里西亞的榮耀 |  |
+|282 | 泣き虫天馬騎士 | Crybaby Knight | 愛哭鬼天馬騎士 |  |
+|283 | ヴェルトマーの兄弟 | Velthomer Brothers | 貝爾特瑪的兄弟 |  |
+|284 | 巨人の国の王女 | Jötun Princess | 巨人之國的公主 |  |
+|285 | 王女の本心 | Princess's Truth | 公主的真實想法 |  |
+|286 | 生真面目な騎士 | Sincere Knight | 正經八百的騎士 |  |
+|287 | 居眠り同級生 | Dozing Classmate | 打瞌睡的同學 |  |
+|288 | エドマンド家の養女 | Margrave's Daughter | 艾德蒙家的養女 |  |
+|289 | 諍いを越えて | Overcoming Differences | 盡釋前嫌 |  |
+|290 | 遠い思い出 | Distant Memory | 遙遠的回憶 |  |
+|291 | すご腕の天馬騎士 | The Great Wing | 出眾的天馬騎士 |  |
+|292 | 望まぬ再会 | Unwelcome Reunion | 事與願違的重逢 |  |
+|293 | 銀の魔道軍将 | Mage General | 銀之魔道軍將 |  |
+|294 | 賢者の真実 | Truth of the Sage | 賢者的真相 |  |
+|295 | 読めぬ思惑 | Unknown Future | 猜不透的想法 |  |
+|296 | 闇色の忠節 | Devoted Darkness | 黑暗的忠義 |  |
+|297 | 狂乱の王子 | Savage Boar | 狂亂的王子 |  |
+|298 | 覇道の終着点 | Hegemon Husk | 霸王之路的終點 |  |
+|299 | 過去を求めて | Seeking the Past | 尋覓過去 |  |
+|300 | 軋む歯車 | Grinding Gears | 嘎吱作響的齒輪 |  |
+|301 | 我道の魔道士 | Odd Wayfarer | 堅持自我的魔道士 |  |
+|302 | 献身の聖女 | Devoted Saint | 奉獻的聖女 |  |
+|303 | 優しき長女 | Kind Eldest Sister | 溫柔的長女 |  |
+|304 | 失いし過去 | Past Unknown | 遺失的過往 |  |
+|305 | あなたの居る場所 | Rightful Place | 你所在的地方 |  |
+|306 | 笑い上戸の呪い師 | Merry Diviner | 愛笑的符咒師 |  |
+|307 | 禁忌の呪術師 | Rulebreaker Mage | 禁忌的咒術師 |  |
+|308 | 女の本性 | Wily Warrior | 女人的本性 |  |
+|309 | 強面の重騎士 | Sensitive Soul | 長相凶悍的重騎士 |  |
+|310 | 狂気の襲撃者 | Passion's Madness | 瘋狂的襲擊者 |  |
+|311 | 穏やかなる祈り | Serene Adherent | 平靜的祈禱 |  |
+|312 | 誓いの優王女 | Pledged Restorer | 起誓的善良公主 |  |
+|313 | 大修道院の | Nothing to Report | 大修道院的 |  |
+|314 | 光の王子 | Prince of Light | 光之王子 |  |
+|315 | 壊れゆく王国 | Desolation | 步向毀滅的王國 |  |
+|316 | どこにも帰さない | Nowhere Left | 別想回去 |  |
+|317 | 雌伏令嬢 | Fallen Noble | 雌伏千金 |  |
+|318 | 灰色の義侠心 | Ashen Valiant | 灰色的俠義心 |  |
+|319 | 全てを失って | Everything, Lost | 盡失一切 |  |
+|320 | 紡がれた歴史 | Fabric of History | 交織的歷史 |  |
+|321 | 異形の敵 | Twisted Foe | 異形的敵人 |  |
+|322 | 決別 | Parting Ways | 訣別 |  |
+|323 | 律義の狼 | Coyote's Justice | 律儀之狼 |  |
+|324 | 家族 | Family | 家人 |  |
+|325 | 懐かしい友 | Old Friends | 令人懷念的朋友 |  |
+|326 | 魔剣グラム | The Sword Gramr | 魔劍格拉姆 |  |
+|327 | 覚悟の伯爵家令嬢 | Resolute Damsel | 下決心的伯爵家千金 |  |
+|328 | 小人の王冠 | Crown of the Dvergar | 小人王冠 |  |
+|329 | 王女の旅立ち | Departure | 公主的旅程 |  |
+|330 | エンブラの災厄 | Emblian Calamity | 恩布拉的災厄 |  |
+|331 | 天を閉ざせば空はなく | Closure Above | 天若封閉則無蒼穹 |  |
+|332 | 地を閉ざせば命はなく | Closure Below | 地若封閉則無生命 |  |
+|333 | 時を閉ざせば未来はない | Closure Ahead | 時若封閉則無未來 |  |
+|334 | 閉ざされた世界 | Closed-Off World | 被封閉的世界 |  |
+|335 | 奇なる翼を追って | Shadowy Wings | 追尋奇怪的翅膀 |  |
+|336 | 真理の探求者 | Pursuer of Truth | 真理的探求者 |  |
+|337 | 勇者の末裔 | Radiant Hero | 勇者的後裔 |  |
+|338 | 東王と西王 | East-Khan and West-Khan | 東境王與西境王 |  |
+|339 | 呪詛部隊の長 | Curse Director | 詛咒部隊隊長 |  |
+|340 | 声がきこえる | Hearing Voices | 聽到聲音 |  |
+|341 | 盗賊の達観 | A Thief's Perspective | 盜賊的領悟 |  |
+|342 | 狩人の涙 | An Archer's Tears | 獵人之淚 |  |
+|343 | 砂塵の王の開花 | A Sandstorm's Ascension | 沙塵之王的綻放 |  |
+|344 | すべてを失い、落ちなさい | Curtain's Fall | 失去所有，墜入深淵吧 |  |
+|345 | 味方はもういない | Nowhere to Turn | 孤立無援 |  |
+|346 | 理魔道士の嘆息 | Mage's Lament | 理魔道士的嘆息 |  |
+|347 | 黒の宣告 | Sentenced to Darkness | 漆黑宣告 |  |
+|348 | いつか、友達にだって | Friends One Day | 總有一天能成為朋友 |  |
+|349 | 告げられた別離 | Coerced Parting | 離別的告知 |  |
+|350 | 光の眷属 | Light's Path | 光之眷屬 |  |
+|351 | 軍師は語る | Moving Forward | 軍師言道 |  |
+|352 | 豊かなる恵みは | Abundant Offerings | 豐厚的恩惠 |  |
+|353 | 無情の策 | Heartless Scheme | 無情的計策 |  |
+|354 | 僕が殺した | I Killed Him | 人是我殺的 |  |
+|355 | 監獄要塞 | Dungeon Keep | 監獄要塞 |  |
+|356 | 囚われの皇女 | Princess Seized | 被囚禁的皇女 |  |
+|357 | 嘘の形勢 | State of Deception | 虛假的情勢 |  |
+|358 | あなたが決める | Make Your Choice | 由你決定 |  |
+|359 | 処刑の日 | Day of Execution | 處刑的日子 |  |
+|360 | 宮廷の舞曲 | Royal Courtship | 宮廷的舞曲 |  |
+|361 | 白き独白 | Deepest Wish | 純白的獨白 |  |
+|362 | 心は死せず | Undying Breath | 心永不亡 |  |
+|363 | 姉、妹 | Between Sisters | 姐妹 |  |
+|364 | すべては闇へ | Descending Darkness | 全部被封閉至黑暗之中 |  |
+
