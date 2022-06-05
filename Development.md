@@ -1,0 +1,20 @@
+**This note is only for developer(myself). It is not for players to read.**
+
+# Chapter Creation
+[![Chapter Creation](https://img.youtube.com/vi/MghwGVvKYoI/0.jpg)](https://www.youtube.com/watch?v=MghwGVvKYoI)
+
+# Tool Memo
+## Decrease Color
+### FEB Core (Recommended)
+Needs .Net. Needs `libgdiplus` on non-Windows.
+### FEA Core
+Needs Java. [Patch](https://github.com/laqieer/fe7-jp-stunning-tribble/blob/master/tool/map/MapImage.patch).
+
+## Convert Voice
+### [CKBtoWav](http://www.mediafire.com/file/s9wbc3bct1spb1a/CKBtoWav.zip)
+Only works on Windows (including WSL).
+### [cktool](https://github.com/laqieer/ck/tree/2388e4e94dd96c331364ee03e70a8a00c8b67fe1)
+Includes:
+- Visual Studio project for Windows
+- XCode project for Mac
+- Makefile for Linux
