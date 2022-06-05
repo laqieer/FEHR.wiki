@@ -8,7 +8,7 @@
 ### FEB Core (Recommended)
 Needs .Net. Needs `libgdiplus` on non-Windows.
 ### FEA Core
-Needs Java. [Patch](https://github.com/laqieer/fe7-jp-stunning-tribble/blob/master/tool/map/MapImage.patch).
+Needs Java. [Patch for Map](https://github.com/laqieer/fe7-jp-stunning-tribble/blob/master/tool/map/MapImage.patch).
 
 ## Convert Voice
 ### [CKBtoWav](http://www.mediafire.com/file/s9wbc3bct1spb1a/CKBtoWav.zip)
