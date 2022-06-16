@@ -249,8 +249,8 @@
 |242|影の英雄の誓い| A Shadow's Vow| 影之英雄的誓言|[BV11Y411c7rU](https://www.bilibili.com/video/BV11Y411c7rU/)|
 |243|虐げられる子たち| Agony of Youth| 受虐的孩子們|[BV1PY411w7Qr](https://www.bilibili.com/video/BV1PY411w7Qr/)|
 |244|すべての夢の王| Over All Dreams| 萬夢之王|[BV14A4y1f7UH](https://www.bilibili.com/video/BV14A4y1f7UH/)|
-|破·上|我は汝を召喚す| "I summon thee!"| 吾將召喚汝前來|[BV1va41177Yg](https://www.bilibili.com/video/BV1va41177Yg/)|
-|破·下|伝承に曰く| The Legend| 傳說有云|[BV1zS4y1B79H](https://www.bilibili.com/video/BV1zS4y1B79H/)|
+|破·上|我は汝を召喚す| "I summon thee!"| 吾將召喚汝前來|[BV1Ua411L7xF](https://www.bilibili.com/video/BV1Ua411L7xF/)|
+|破·下|伝承に曰く| The Legend| 傳說有云|[BV1aL4y1N7MS](https://www.bilibili.com/video/BV1aL4y1N7MS/)|
 |245|いつか大人になったら| Having Grown| 等到長大之後||
 |246|ファーガス王の道| Path of Faerghus| 法嘉斯王的道路||
 |247|パルミラ国王の道| Path of Almyra| 帕邁拉國王的道路||
