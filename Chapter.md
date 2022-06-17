@@ -251,7 +251,7 @@
 |244|すべての夢の王| Over All Dreams| 萬夢之王|[BV14A4y1f7UH](https://www.bilibili.com/video/BV14A4y1f7UH/)|
 |破·上|我は汝を召喚す| "I summon thee!"| 吾將召喚汝前來|[BV1Ua411L7xF](https://www.bilibili.com/video/BV1Ua411L7xF/)|
 |破·下|伝承に曰く| The Legend| 傳說有云|[BV1aL4y1N7MS](https://www.bilibili.com/video/BV1aL4y1N7MS/)|
-|245|いつか大人になったら| Having Grown| 等到長大之後||
+|245|いつか大人になったら| Having Grown| 等到長大之後|[BV1pT411G74y](https://www.bilibili.com/video/BV1pT411G74y/)|
 |246|ファーガス王の道| Path of Faerghus| 法嘉斯王的道路||
 |247|パルミラ国王の道| Path of Almyra| 帕邁拉國王的道路||
 |248|アドラステア皇帝の道| Path of Adrestia| 阿德剌斯忒亞皇帝的道路||
