@@ -252,26 +252,26 @@
 |破·上|我は汝を召喚す| "I summon thee!"| 吾將召喚汝前來|[BV1Ua411L7xF](https://www.bilibili.com/video/BV1Ua411L7xF/)|
 |破·下|伝承に曰く| The Legend| 傳說有云|[BV1aL4y1N7MS](https://www.bilibili.com/video/BV1aL4y1N7MS/)|
 |245|いつか大人になったら| Having Grown| 等到長大之後|[BV1pT411G74y](https://www.bilibili.com/video/BV1pT411G74y/)|
-|246|ファーガス王の道| Path of Faerghus| 法嘉斯王的道路||
-|247|パルミラ国王の道| Path of Almyra| 帕邁拉國王的道路||
-|248|アドラステア皇帝の道| Path of Adrestia| 阿德剌斯忒亞皇帝的道路||
-|249|ただ、愛してほしかった| To Feel Loved| 只是希望你愛著我||
-|250|終わっていない| Not Done Yet| 尚未終結||
-|251|ずっと泣いていた子| Cry for Help| 曾不停哭泣的孩子||
-|252|とりかえて、またとりかえて| Changing Exchange| 交換，再交換||
-|253|私の夢を| What I Dreamed Of| 我的夢||
-|254|すべてが始まった日| Where It Started| 那天是一切的開端||
-|255 | 鋼の世界 | World of Steel | 鋼鐵世界 |  |
-|256 | 聖教会の妹 | Sister of the Church | 聖教會的妹妹 |  |
-|257 | 聖教会の兄 | Brother of the Church | 聖教會的哥哥 |  |
-|258 | 守ってあげたかった | All to Protect Her | 明明還想守護 |  |
-|259 | あなたは誰 | Who Are You? | 你是誰 |  |
-|260 | それはあたかも夢のよう | Like a Dream | 那也宛如夢境 |  |
-|261 | 日々繰り返しそれは現れ | Again and Again | 日復一日，終將顯現 |  |
-|262 | それこそ真と信じるが | Facing Reality | 深信將會成真 |  |
-|263 | それを確かめる術はない | That Sleep of Death | 無法確認 |  |
-|264 | 夢の終焉を告げる世界、それが | The Waking World | 夢境終結的世界 |  |
-|265 | 機械仕掛けの王女 | Princess ex Machina | 操縱機械的公主 |  |
+|246|ファーガス王の道| Path of Faerghus| 法嘉斯王的道路|[BV1ma411s7ZD](https://www.bilibili.com/video/BV1ma411s7ZD/)|
+|247|パルミラ国王の道| Path of Almyra| 帕邁拉國王的道路|[BV1yW4y1k78U](https://www.bilibili.com/video/BV1yW4y1k78U/)|
+|248|アドラステア皇帝の道| Path of Adrestia| 阿德剌斯忒亞皇帝的道路|[BV1cN4y137Wo](https://www.bilibili.com/video/BV1cN4y137Wo/)|
+|249|ただ、愛してほしかった| To Feel Loved| 只是希望你愛著我|[BV1FZ4y1B7X8](https://www.bilibili.com/video/BV1FZ4y1B7X8/)|
+|250|終わっていない| Not Done Yet| 尚未終結|[BV1pZ4y1v7sA](https://www.bilibili.com/video/BV1pZ4y1v7sA/)|
+|251|ずっと泣いていた子| Cry for Help| 曾不停哭泣的孩子|[BV1JU4y1979r](https://www.bilibili.com/video/BV1JU4y1979r/)|
+|252|とりかえて、またとりかえて| Changing Exchange| 交換，再交換|[BV1YF411c7uW](https://www.bilibili.com/video/BV1YF411c7uW/)|
+|253|私の夢を| What I Dreamed Of| 我的夢|[BV1GN4y137pi](https://www.bilibili.com/video/BV1GN4y137pi/)|
+|254|すべてが始まった日| Where It Started| 那天是一切的開端|[BV1SZ4y1v7VF](https://www.bilibili.com/video/BV1SZ4y1v7VF/)|
+|255 | 鋼の世界 | World of Steel | 鋼鐵世界 |[BV1nS4y1v7LG](https://www.bilibili.com/video/BV1nS4y1v7LG/)|
+|256 | 聖教会の妹 | Sister of the Church | 聖教會的妹妹 |[BV1jB4y1q7oS](https://www.bilibili.com/video/BV1jB4y1q7oS/)|
+|257 | 聖教会の兄 | Brother of the Church | 聖教會的哥哥 |[BV1KB4y1q7zS](https://www.bilibili.com/video/BV1KB4y1q7zS/)|
+|258 | 守ってあげたかった | All to Protect Her | 明明還想守護 |BV17t4y1a7Ff[](https://www.bilibili.com/video/BV17t4y1a7Ff/)|
+|259 | あなたは誰 | Who Are You? | 你是誰 |[BV1ga411x7Di](https://www.bilibili.com/video/BV1ga411x7Di/)|
+|260 | それはあたかも夢のよう | Like a Dream | 那也宛如夢境 |[BV1zY411T7EJ](https://www.bilibili.com/video/BV1zY411T7EJ/)|
+|261 | 日々繰り返しそれは現れ | Again and Again | 日復一日，終將顯現 |[BV1dT411g7Ya](https://www.bilibili.com/video/BV1dT411g7Ya/)|
+|262 | それこそ真と信じるが | Facing Reality | 深信將會成真 |[BV1MN4y1G7LC](https://www.bilibili.com/video/BV1MN4y1G7LC/)|
+|263 | それを確かめる術はない | That Sleep of Death | 無法確認 |[BV1za411W7JN](https://www.bilibili.com/video/BV1za411W7JN/)|
+|264 | 夢の終焉を告げる世界、それが | The Waking World | 夢境終結的世界 |[BV1sY4y137Js](https://www.bilibili.com/video/BV1sY4y137Js/)|
+|265 | 機械仕掛けの王女 | Princess ex Machina | 操縱機械的公主 |[BV13Z4y1i7rD](https://www.bilibili.com/video/BV13Z4y1i7rD/)|
 |266 | 曠野の王 | King of Desolation | 曠野之王 |  |
 |267 | 道を拓く鍵は | Insight and Inroads | 開拓道路的關鍵 |  |
 |268 | 王女の迷い | Wavering Resolve | 公主的迷惘 |  |
