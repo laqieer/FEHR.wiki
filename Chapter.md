@@ -264,7 +264,7 @@
 |255 | 鋼の世界 | World of Steel | 鋼鐵世界 |[BV1nS4y1v7LG](https://www.bilibili.com/video/BV1nS4y1v7LG/)|
 |256 | 聖教会の妹 | Sister of the Church | 聖教會的妹妹 |[BV1jB4y1q7oS](https://www.bilibili.com/video/BV1jB4y1q7oS/)|
 |257 | 聖教会の兄 | Brother of the Church | 聖教會的哥哥 |[BV1KB4y1q7zS](https://www.bilibili.com/video/BV1KB4y1q7zS/)|
-|258 | 守ってあげたかった | All to Protect Her | 明明還想守護 |BV17t4y1a7Ff[](https://www.bilibili.com/video/BV17t4y1a7Ff/)|
+|258 | 守ってあげたかった | All to Protect Her | 明明還想守護 |[BV17t4y1a7Ff](https://www.bilibili.com/video/BV17t4y1a7Ff/)|
 |259 | あなたは誰 | Who Are You? | 你是誰 |[BV1ga411x7Di](https://www.bilibili.com/video/BV1ga411x7Di/)|
 |260 | それはあたかも夢のよう | Like a Dream | 那也宛如夢境 |[BV1zY411T7EJ](https://www.bilibili.com/video/BV1zY411T7EJ/)|
 |261 | 日々繰り返しそれは現れ | Again and Again | 日復一日，終將顯現 |[BV1dT411g7Ya](https://www.bilibili.com/video/BV1dT411g7Ya/)|
