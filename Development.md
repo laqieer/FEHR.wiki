@@ -5,16 +5,13 @@
 
 # Tool Memo
 ## Decrease Color
-### FEB Core (Recommended)
-Needs .Net. Needs `libgdiplus` on non-Windows.
-### FEA Core
-Needs Java. [Patch for Map](https://github.com/laqieer/fe7-jp-stunning-tribble/blob/master/tool/map/MapImage.patch).
+- FEB Core (Recommended): Needs .Net. Needs `libgdiplus` on non-Windows.
+- FEA Core: Needs Java. [Patch for Map](https://github.com/laqieer/fe7-jp-stunning-tribble/blob/master/tool/map/MapImage.patch).
 
 ## Convert Voice
-### [CKBtoWav](http://www.mediafire.com/file/s9wbc3bct1spb1a/CKBtoWav.zip)
-Only works on Windows (including WSL).
-### [cktool](https://github.com/laqieer/ck/tree/2388e4e94dd96c331364ee03e70a8a00c8b67fe1)
-Includes:
-- Visual Studio project for Windows
-- XCode project for Mac
-- Makefile for Linux
+- [CKBtoWav](http://www.mediafire.com/file/s9wbc3bct1spb1a/CKBtoWav.zip): Only works on Windows (including WSL).
+- [cktool](https://github.com/laqieer/ck/tree/2388e4e94dd96c331364ee03e70a8a00c8b67fe1): Includes Visual Studio project for Windows, XCode project for Mac and Makefile for Linux.
+
+## Space Analysis
+- [MapViewer](https://github.com/govind-mukundan/MapViewer) (Recommended)
+- [amap](https://www.sikorskiy.net/info/prj/amap/)
