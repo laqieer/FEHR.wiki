@@ -12,6 +12,11 @@
 - [CKBtoWav](http://www.mediafire.com/file/s9wbc3bct1spb1a/CKBtoWav.zip): Only works on Windows (including WSL).
 - [cktool](https://github.com/laqieer/ck/tree/2388e4e94dd96c331364ee03e70a8a00c8b67fe1): Includes Visual Studio project for Windows, XCode project for Mac and Makefile for Linux.
 
+## Convert Animation
+- [ssbp-Viewer](https://github.com/Deefunct/ssbp-Viewer): `Shift + Q`
+  - [pival13's fork](https://github.com/pival13/ssbp-Viewer): `E`
+- [ssbp2gif](https://github.com/laqieer/ssbp2gif)
+
 ## Space Analysis
 - [MapViewer](https://github.com/govind-mukundan/MapViewer) (Recommended)
 - [amap](https://www.sikorskiy.net/info/prj/amap/)
