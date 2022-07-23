@@ -20,3 +20,12 @@
 ## Space Analysis
 - [MapViewer](https://github.com/govind-mukundan/MapViewer) (Recommended)
 - [amap](https://www.sikorskiy.net/info/prj/amap/)
+
+### Report for [v6.0](https://github.com/laqieer/fe7-jp-stunning-tribble/releases/tag/v6.0)
+```
+chapter maps: 10425132(62.1%)
+battle animations: 1584707(9.4%)
+character voices: 1052112(6.3%)
+songs: 514488(3.1%)
+texts: 487088(2.9%)
+```
