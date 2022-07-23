@@ -25,7 +25,7 @@
 ```
 chapter maps: 10,425,132(62.1%)
 battle animations: 1,584,707(9.4%)
-backgrounds: 1225188(7.3%)
+backgrounds: 1,225,188(7.3%)
 character voices: 1,052,112(6.3%)
 songs: 514,488(3.1%)
 texts: 487,088(2.9%)
