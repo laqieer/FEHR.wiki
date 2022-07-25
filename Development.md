@@ -21,12 +21,13 @@
 - [MapViewer](https://github.com/govind-mukundan/MapViewer) (Recommended)
 - [amap](https://www.sikorskiy.net/info/prj/amap/)
 
-### Report for [v6.0](https://github.com/laqieer/fe7-jp-stunning-tribble/releases/tag/v6.0)
-```
-chapter maps: 10,425,132(62.1%)
-battle animations: 1,584,707(9.4%)
-backgrounds: 1,225,188(7.3%)
-character voices: 1,052,112(6.3%)
-songs: 514,488(3.1%)
-texts: 487,088(2.9%)
-```
+### Report for [v6.1](https://github.com/laqieer/fe7-jp-stunning-tribble/releases/tag/v6.1)
+
+|Resource|Amount|Size (byte)|Percentage|
+|---|---|---|---|
+|Map|340|10,487,256|62.5%|
+|Animation|64|1,548,115|9.2%|
+|BG|79|1,225,188|7.3%|
+|Voice|296|1,052,112|6.3%|
+|BGM|121|514,488|3.1%|
+|Text|NA|487,240|2.9%|
