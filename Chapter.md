@@ -272,78 +272,78 @@
 |263 | それを確かめる術はない | That Sleep of Death | 無法確認 |[BV1za411W7JN](https://www.bilibili.com/video/BV1za411W7JN/)|
 |264 | 夢の終焉を告げる世界、それが | The Waking World | 夢境終結的世界 |[BV1sY4y137Js](https://www.bilibili.com/video/BV1sY4y137Js/)|
 |265 | 機械仕掛けの王女 | Princess ex Machina | 操縱機械的公主 |[BV13Z4y1i7rD](https://www.bilibili.com/video/BV13Z4y1i7rD/)|
-|266 | 曠野の王 | King of Desolation | 曠野之王 |  |
-|267 | 道を拓く鍵は | Insight and Inroads | 開拓道路的關鍵 |  |
-|268 | 王女の迷い | Wavering Resolve | 公主的迷惘 |  |
-|269 | 王国の兄妹 | Royal Family | 王國兄妹 |  |
-|270 | すれ違う想い | Conflicting Feelings | 相違的心意 |  |
-|271 | 虎目石の野心 | Tiger-Eye Ambition | 虎眼石的野心 |  |
-|272 | 蛍石の誓い | Fluorspar Fealty | 螢石的誓言 |  |
-|273 | 黒曜石の忠義 | Obsidian Honor | 黑曜石的忠義 |  |
-|274 | お前なんかいらない | Useless Gestures | 才不需要妳 |  |
-|275 | 求めるものは | Key Ingredient | 所求之物 |  |
-|276 | アルスターの王女 | Princess of Ulster | 阿爾斯特的公主 |  |
-|277 | ロプトの姫 | Lady of Loptr | 羅普托的公主 |  |
-|278 | 誓いの魔道士 | A Mage's Oath | 起誓的魔道士 |  |
-|279 | 王と賢者 | King and Sage | 王與賢者 |  |
-|280 | 幼き賢者 | Youthful Sage | 幼小的賢者 |  |
-|281 | シレジアの誇り | Pride of Silesse | 西里西亞的榮耀 |  |
-|282 | 泣き虫天馬騎士 | Crybaby Knight | 愛哭鬼天馬騎士 |  |
-|283 | ヴェルトマーの兄弟 | Velthomer Brothers | 貝爾特瑪的兄弟 |  |
-|284 | 巨人の国の王女 | Jötun Princess | 巨人之國的公主 |  |
-|285 | 王女の本心 | Princess's Truth | 公主的真實想法 |  |
-|286 | 生真面目な騎士 | Sincere Knight | 正經八百的騎士 |  |
-|287 | 居眠り同級生 | Dozing Classmate | 打瞌睡的同學 |  |
-|288 | エドマンド家の養女 | Margrave's Daughter | 艾德蒙家的養女 |  |
-|289 | 諍いを越えて | Overcoming Differences | 盡釋前嫌 |  |
-|290 | 遠い思い出 | Distant Memory | 遙遠的回憶 |  |
-|291 | すご腕の天馬騎士 | The Great Wing | 出眾的天馬騎士 |  |
-|292 | 望まぬ再会 | Unwelcome Reunion | 事與願違的重逢 |  |
-|293 | 銀の魔道軍将 | Mage General | 銀之魔道軍將 |  |
-|294 | 賢者の真実 | Truth of the Sage | 賢者的真相 |  |
-|295 | 読めぬ思惑 | Unknown Future | 猜不透的想法 |  |
-|296 | 闇色の忠節 | Devoted Darkness | 黑暗的忠義 |  |
-|297 | 狂乱の王子 | Savage Boar | 狂亂的王子 |  |
-|298 | 覇道の終着点 | Hegemon Husk | 霸王之路的終點 |  |
-|299 | 過去を求めて | Seeking the Past | 尋覓過去 |  |
-|300 | 軋む歯車 | Grinding Gears | 嘎吱作響的齒輪 |  |
-|301 | 我道の魔道士 | Odd Wayfarer | 堅持自我的魔道士 |  |
-|302 | 献身の聖女 | Devoted Saint | 奉獻的聖女 |  |
-|303 | 優しき長女 | Kind Eldest Sister | 溫柔的長女 |  |
-|304 | 失いし過去 | Past Unknown | 遺失的過往 |  |
-|305 | あなたの居る場所 | Rightful Place | 你所在的地方 |  |
-|306 | 笑い上戸の呪い師 | Merry Diviner | 愛笑的符咒師 |  |
-|307 | 禁忌の呪術師 | Rulebreaker Mage | 禁忌的咒術師 |  |
-|308 | 女の本性 | Wily Warrior | 女人的本性 |  |
-|309 | 強面の重騎士 | Sensitive Soul | 長相凶悍的重騎士 |  |
-|310 | 狂気の襲撃者 | Passion's Madness | 瘋狂的襲擊者 |  |
-|311 | 穏やかなる祈り | Serene Adherent | 平靜的祈禱 |  |
-|312 | 誓いの優王女 | Pledged Restorer | 起誓的善良公主 |  |
-|313 | 大修道院の | Nothing to Report | 大修道院的 |  |
-|314 | 光の王子 | Prince of Light | 光之王子 |  |
-|315 | 壊れゆく王国 | Desolation | 步向毀滅的王國 |  |
-|316 | どこにも帰さない | Nowhere Left | 別想回去 |  |
-|317 | 雌伏令嬢 | Fallen Noble | 雌伏千金 |  |
-|318 | 灰色の義侠心 | Ashen Valiant | 灰色的俠義心 |  |
-|319 | 全てを失って | Everything, Lost | 盡失一切 |  |
-|320 | 紡がれた歴史 | Fabric of History | 交織的歷史 |  |
-|321 | 異形の敵 | Twisted Foe | 異形的敵人 |  |
-|322 | 決別 | Parting Ways | 訣別 |  |
-|323 | 律義の狼 | Coyote's Justice | 律儀之狼 |  |
-|324 | 家族 | Family | 家人 |  |
-|325 | 懐かしい友 | Old Friends | 令人懷念的朋友 |  |
-|326 | 魔剣グラム | The Sword Gramr | 魔劍格拉姆 |  |
-|327 | 覚悟の伯爵家令嬢 | Resolute Damsel | 下決心的伯爵家千金 |  |
-|328 | 小人の王冠 | Crown of the Dvergar | 小人王冠 |  |
-|329 | 王女の旅立ち | Departure | 公主的旅程 |  |
-|330 | エンブラの災厄 | Emblian Calamity | 恩布拉的災厄 |  |
-|331 | 天を閉ざせば空はなく | Closure Above | 天若封閉則無蒼穹 |  |
-|332 | 地を閉ざせば命はなく | Closure Below | 地若封閉則無生命 |  |
-|333 | 時を閉ざせば未来はない | Closure Ahead | 時若封閉則無未來 |  |
-|334 | 閉ざされた世界 | Closed-Off World | 被封閉的世界 |  |
-|335 | 奇なる翼を追って | Shadowy Wings | 追尋奇怪的翅膀 |  |
-|336 | 真理の探求者 | Pursuer of Truth | 真理的探求者 |  |
-|337 | 勇者の末裔 | Radiant Hero | 勇者的後裔 |  |
+|266 | 曠野の王 | King of Desolation | 曠野之王 |[BV1vY411N7NC](https://www.bilibili.com/video/BV1vY411N7NC/)|
+|267 | 道を拓く鍵は | Insight and Inroads | 開拓道路的關鍵 |[BV1r3411w7Pz](https://www.bilibili.com/video/BV1r3411w7Pz/)|
+|268 | 王女の迷い | Wavering Resolve | 公主的迷惘 |[BV1XN4y1u7Z5](https://www.bilibili.com/video/BV1XN4y1u7Z5/)|
+|269 | 王国の兄妹 | Royal Family | 王國兄妹 |[BV14S4y1p7sM](https://www.bilibili.com/video/BV14S4y1p7sM/)|
+|270 | すれ違う想い | Conflicting Feelings | 相違的心意 |[BV1Ka411s71v](https://www.bilibili.com/video/BV1Ka411s71v/)|
+|271 | 虎目石の野心 | Tiger-Eye Ambition | 虎眼石的野心 |[BV1BU4y1Q7c4](https://www.bilibili.com/video/BV1BU4y1Q7c4/)|
+|272 | 蛍石の誓い | Fluorspar Fealty | 螢石的誓言 |[BV1at4y187k9](https://www.bilibili.com/video/BV1at4y187k9/)|
+|273 | 黒曜石の忠義 | Obsidian Honor | 黑曜石的忠義 |[BV1RB4y1p7Fs](https://www.bilibili.com/video/BV1RB4y1p7Fs/)|
+|274 | お前なんかいらない | Useless Gestures | 才不需要妳 |[BV1zv4y1u7qS](https://www.bilibili.com/video/BV1zv4y1u7qS/)|
+|275 | 求めるものは | Key Ingredient | 所求之物 |[BV1y3411w7yw](https://www.bilibili.com/video/BV1y3411w7yw/)|
+|276 | アルスターの王女 | Princess of Ulster | 阿爾斯特的公主 |[BV1kt4y1t7Wc](https://www.bilibili.com/video/BV1kt4y1t7Wc/)|
+|277 | ロプトの姫 | Lady of Loptr | 羅普托的公主 |[BV1bv4y1T7oe](https://www.bilibili.com/video/BV1bv4y1T7oe/)|
+|278 | 誓いの魔道士 | A Mage's Oath | 起誓的魔道士 |[BV1Qv4y1T71F](https://www.bilibili.com/video/BV1Qv4y1T71F/)|
+|279 | 王と賢者 | King and Sage | 王與賢者 |[BV1rB4y1W734](https://www.bilibili.com/video/BV1rB4y1W734/)|
+|280 | 幼き賢者 | Youthful Sage | 幼小的賢者 |[BV1PW4y167c1](https://www.bilibili.com/video/BV1PW4y167c1/)|
+|281 | シレジアの誇り | Pride of Silesse | 西里西亞的榮耀 |[BV1ct4y1h7Sa](https://www.bilibili.com/video/BV1ct4y1h7Sa/)|
+|282 | 泣き虫天馬騎士 | Crybaby Knight | 愛哭鬼天馬騎士 |[BV1e94y1R7Pm](https://www.bilibili.com/video/BV1e94y1R7Pm/)|
+|283 | ヴェルトマーの兄弟 | Velthomer Brothers | 貝爾特瑪的兄弟 |[BV1R3411F7kL](https://www.bilibili.com/video/BV1R3411F7kL/)|
+|284 | 巨人の国の王女 | Jötun Princess | 巨人之國的公主 |[BV1qt4y1t7dJ](https://www.bilibili.com/video/BV1qt4y1t7dJ/)|
+|285 | 王女の本心 | Princess's Truth | 公主的真實想法 |[BV1YT411u7w5](https://www.bilibili.com/video/BV1YT411u7w5/)|
+|286 | 生真面目な騎士 | Sincere Knight | 正經八百的騎士 |[BV1EY4y1E7dP](https://www.bilibili.com/video/BV1EY4y1E7dP/)|
+|287 | 居眠り同級生 | Dozing Classmate | 打瞌睡的同學 |[BV1SW4y1z7d2](https://www.bilibili.com/video/BV1SW4y1z7d2/)|
+|288 | エドマンド家の養女 | Margrave's Daughter | 艾德蒙家的養女 |[BV1Fr4y1u7Gx](https://www.bilibili.com/video/BV1Fr4y1u7Gx/)|
+|289 | 諍いを越えて | Overcoming Differences | 盡釋前嫌 |[BV1EV4y1n7si](https://www.bilibili.com/video/BV1EV4y1n7si/)|
+|290 | 遠い思い出 | Distant Memory | 遙遠的回憶 |[BV1cU4y1D7gi](https://www.bilibili.com/video/BV1cU4y1D7gi/)|
+|291 | すご腕の天馬騎士 | The Great Wing | 出眾的天馬騎士 |[BV1gV4y1n7eo](https://www.bilibili.com/video/BV1gV4y1n7eo/)|
+|292 | 望まぬ再会 | Unwelcome Reunion | 事與願違的重逢 |[BV17t4y1b7DB](https://www.bilibili.com/video/BV17t4y1b7DB/)|
+|293 | 銀の魔道軍将 | Mage General | 銀之魔道軍將 |[BV1Gt4y1b7Az](https://www.bilibili.com/video/BV1Gt4y1b7Az/)|
+|294 | 賢者の真実 | Truth of the Sage | 賢者的真相 |[BV1B3411c79v](https://www.bilibili.com/video/BV1B3411c79v/)|
+|295 | 読めぬ思惑 | Unknown Future | 猜不透的想法 |[BV14B4y1e7LW](https://www.bilibili.com/video/BV14B4y1e7LW/)|
+|296 | 闇色の忠節 | Devoted Darkness | 黑暗的忠義 |[BV1jB4y1e7Sv](https://www.bilibili.com/video/BV1jB4y1e7Sv/)|
+|297 | 狂乱の王子 | Savage Boar | 狂亂的王子 |[BV1Wf4y1d7uB](https://www.bilibili.com/video/BV1Wf4y1d7uB/)|
+|298 | 覇道の終着点 | Hegemon Husk | 霸王之路的終點 |[BV1h34y1n7yk](https://www.bilibili.com/video/BV1h34y1n7yk/)|
+|299 | 過去を求めて | Seeking the Past | 尋覓過去 |[BV1cS4y1H7Hq](https://www.bilibili.com/video/BV1cS4y1H7Hq/)|
+|300 | 軋む歯車 | Grinding Gears | 嘎吱作響的齒輪 |[BV1cS4y1H7Hq](https://www.bilibili.com/video/BV1cS4y1H7Hq/)|
+|301 | 我道の魔道士 | Odd Wayfarer | 堅持自我的魔道士 |[BV1iU4y1D7oT](https://www.bilibili.com/video/BV1iU4y1D7oT/)|
+|302 | 献身の聖女 | Devoted Saint | 奉獻的聖女 |[BV1ra411p7Ja](https://www.bilibili.com/video/BV1ra411p7Ja/)|
+|303 | 優しき長女 | Kind Eldest Sister | 溫柔的長女 |[BV1Gt4y1b7WQ](https://www.bilibili.com/video/BV1Gt4y1b7WQ/)|
+|304 | 失いし過去 | Past Unknown | 遺失的過往 |[BV1WV4y1n76S](https://www.bilibili.com/video/BV1WV4y1n76S/)|
+|305 | あなたの居る場所 | Rightful Place | 你所在的地方 |[BV1XS4y1E76C](https://www.bilibili.com/video/BV1XS4y1E76C/)|
+|306 | 笑い上戸の呪い師 | Merry Diviner | 愛笑的符咒師 |[BV1j34y1H7GY](https://www.bilibili.com/video/BV1j34y1H7GY/)|
+|307 | 禁忌の呪術師 | Rulebreaker Mage | 禁忌的咒術師 |[BV1TS4y1J7jr](https://www.bilibili.com/video/BV1TS4y1J7jr/)|
+|308 | 女の本性 | Wily Warrior | 女人的本性 |[BV1PN4y1T7am](https://www.bilibili.com/video/BV1PN4y1T7am/)|
+|309 | 強面の重騎士 | Sensitive Soul | 長相凶悍的重騎士 |[BV1iZ4y1Y78j](https://www.bilibili.com/video/BV1iZ4y1Y78j/)|
+|310 | 狂気の襲撃者 | Passion's Madness | 瘋狂的襲擊者 |[BV1dB4y1e7FB](https://www.bilibili.com/video/BV1dB4y1e7FB/)|
+|311 | 穏やかなる祈り | Serene Adherent | 平靜的祈禱 |[BV1xV4y1n7rj](https://www.bilibili.com/video/BV1xV4y1n7rj/)|
+|312 | 誓いの優王女 | Pledged Restorer | 起誓的善良公主 |[BV1kB4y1e77o](https://www.bilibili.com/video/BV1kB4y1e77o/)|
+|313 | 大修道院の | Nothing to Report | 大修道院的 |[BV1sG411s7qq](https://www.bilibili.com/video/BV1sG411s7qq/)|
+|314 | 光の王子 | Prince of Light | 光之王子 |[BV1fY4y1j7qv](https://www.bilibili.com/video/BV1fY4y1j7qv/)|
+|315 | 壊れゆく王国 | Desolation | 步向毀滅的王國 |[BV1HN4y1T7Kj](https://www.bilibili.com/video/BV1HN4y1T7Kj/)|
+|316 | どこにも帰さない | Nowhere Left | 別想回去 |[BV1LT411J7ME](https://www.bilibili.com/video/BV1LT411J7ME/)|
+|317 | 雌伏令嬢 | Fallen Noble | 雌伏千金 |[BV1eN4y1T7AS](https://www.bilibili.com/video/BV1eN4y1T7AS/)|
+|318 | 灰色の義侠心 | Ashen Valiant | 灰色的俠義心 |[BV1Pt4y1t7Hx](https://www.bilibili.com/video/BV1Pt4y1t7Hx/)|
+|319 | 全てを失って | Everything, Lost | 盡失一切 |[BV1PB4y1Y78q](https://www.bilibili.com/video/BV1PB4y1Y78q/)|
+|320 | 紡がれた歴史 | Fabric of History | 交織的歷史 |[BV1894y1Q7Wn](https://www.bilibili.com/video/BV1894y1Q7Wn/)|
+|321 | 異形の敵 | Twisted Foe | 異形的敵人 |[BV1De4y1R7ac](https://www.bilibili.com/video/BV1De4y1R7ac/)|
+|322 | 決別 | Parting Ways | 訣別 |[BV1Dg411f7Rk](https://www.bilibili.com/video/BV1Dg411f7Rk/)|
+|323 | 律義の狼 | Coyote's Justice | 律儀之狼 |[BV1k34y1J7XV](https://www.bilibili.com/video/BV1k34y1J7XV/)|
+|324 | 家族 | Family | 家人 |[BV1Vg411Z7bF](https://www.bilibili.com/video/BV1Vg411Z7bF/)|
+|325 | 懐かしい友 | Old Friends | 令人懷念的朋友 |[BV1CS4y177RP](https://www.bilibili.com/video/BV1CS4y177RP/)|
+|326 | 魔剣グラム | The Sword Gramr | 魔劍格拉姆 |[BV1NW4y1U7JG](https://www.bilibili.com/video/BV1NW4y1U7JG/)|
+|327 | 覚悟の伯爵家令嬢 | Resolute Damsel | 下決心的伯爵家千金 |[BV1NW4y1U7et](https://www.bilibili.com/video/BV1NW4y1U7et/)|
+|328 | 小人の王冠 | Crown of the Dvergar | 小人王冠 |[BV1ca411D7Zm](https://www.bilibili.com/video/BV1ca411D7Zm/)|
+|329 | 王女の旅立ち | Departure | 公主的旅程 |[BV1Za411S7i7](https://www.bilibili.com/video/BV1Za411S7i7/)|
+|330 | エンブラの災厄 | Emblian Calamity | 恩布拉的災厄 |[BV1Ka411U742](https://www.bilibili.com/video/BV1Ka411U742/)|
+|331 | 天を閉ざせば空はなく | Closure Above | 天若封閉則無蒼穹 |[BV1XG411n7R8](https://www.bilibili.com/video/BV1XG411n7R8/)|
+|332 | 地を閉ざせば命はなく | Closure Below | 地若封閉則無生命 |[BV1YB4y187KK](https://www.bilibili.com/video/BV1YB4y187KK/)|
+|333 | 時を閉ざせば未来はない | Closure Ahead | 時若封閉則無未來 |[BV1ha411D7hr](https://www.bilibili.com/video/BV1ha411D7hr/)|
+|334 | 閉ざされた世界 | Closed-Off World | 被封閉的世界 |[BV16a411D7ck](https://www.bilibili.com/video/BV16a411D7ck/)|
+|335 | 奇なる翼を追って | Shadowy Wings | 追尋奇怪的翅膀 |[BV1aY4y1A75G](https://www.bilibili.com/video/BV1aY4y1A75G/)|
+|336 | 真理の探求者 | Pursuer of Truth | 真理的探求者 |[BV1ea411U7SE](https://www.bilibili.com/video/BV1ea411U7SE/)|
+|337 | 勇者の末裔 | Radiant Hero | 勇者的後裔 ||
 |338 | 東王と西王 | East-Khan and West-Khan | 東境王與西境王 |  |
 |339 | 呪詛部隊の長 | Curse Director | 詛咒部隊隊長 |  |
 |340 | 声がきこえる | Hearing Voices | 聽到聲音 |  |
