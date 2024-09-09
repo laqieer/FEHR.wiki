@@ -23,6 +23,8 @@
 
 ### Report for [v6.1](https://github.com/laqieer/fe7-jp-stunning-tribble/releases/tag/v6.1)
 
+From: [analyze_map.py](https://github.com/laqieer/FEHR/blob/master/tool/analyze_map.py)
+
 |Resource|Amount|Size (byte)|Percentage|
 |---|---|---|---|
 |Map|339|10,487,256|62.5%|
